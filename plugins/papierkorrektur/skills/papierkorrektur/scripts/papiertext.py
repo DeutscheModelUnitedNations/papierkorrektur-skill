@@ -2,7 +2,7 @@
 """Macht Papiere aus dem MUNIFY DELEGATOR lesbar und vergleicht Versionen.
 
 Eingabe (Datei, `-`/`--stdin` oder ohne Datei: stdin), eins von:
-  - GraphQL-Antwort mit `versions { version status content reviews { statusAfter } }`
+  - GraphQL-Antwort mit `versions { version status content reviews { statusAfter createdAt } }`
   - nur das `content`-Feld einer Version (der JSON-String, mit oder ohne Anführungszeichen)
   - Klartext (oder `--text`): nur Wortzahl
 Erkannt werden TipTap-JSON (Positionspapier) und Resolutions-JSON (Arbeitspapier, auch Altformat).
@@ -67,6 +67,7 @@ class VersionMeta:
     status: str | None = None
     reviewed: bool | None = None  # None = Reviews nicht abgefragt
     changes_requested: bool = False
+    accepted: bool = False  # das letzte Review dieser Version hat angenommen
 
 
 META: dict[int, VersionMeta] = {}
@@ -90,9 +91,13 @@ def find_versions(data: Any) -> dict[int, Any]:
                 meta = META.setdefault(nr, VersionMeta())
                 meta.status = node.get("status", meta.status)
                 if isinstance(reviews, list):
-                    meta.reviewed = len(reviews) > 0
-                    meta.changes_requested = any(
-                        r.get("statusAfter") == "CHANGES_REQUESTED" for r in reviews if isinstance(r, dict))
+                    rs = [r for r in reviews if isinstance(r, dict)]
+                    meta.reviewed = len(rs) > 0
+                    meta.changes_requested = any(r.get("statusAfter") == "CHANGES_REQUESTED" for r in rs)
+                    # `createdAt` (GraphQL) bzw. `reviewedAt` (paper_reviews); ohne Datum zählt die Reihenfolge
+                    last = max(enumerate(rs), key=lambda ir: (str(ir[1].get("createdAt") or ir[1].get("reviewedAt") or ""), ir[0]),
+                               default=(0, None))[1]
+                    meta.accepted = bool(last and last.get("statusAfter") == "ACCEPTED")
             if "content" in node and "version" in node:
                 content = _parse(node["content"])
                 if _is_tiptap(content) or _is_resolution(content):
@@ -417,16 +422,17 @@ def _history(numbers: list[int], versions: dict[int, Any], v_new: int) -> list[s
                                             else f" (frühere Versionen ohne Review: {', '.join(map(str, older))})" if older else ""))
         else:
             notes.append(f"Zweitkorrektur: zuletzt bewertet wurde Version {reviewed[-1]}.")
+            if META[reviewed[-1]].accepted:
+                notes.append(f"Nach Annahme erneut eingereicht: Version {reviewed[-1]} war schon angenommen. "
+                             "Wieder annehmen, wenn sie nicht schlechter geworden ist (SKILL.md, „Schon angenommen“).")
     if older and older[-1] in versions and _same(versions[older[-1]], versions[v_new]):
         notes.append(f"Version {v_new} ist textgleich mit Version {older[-1]}.")
     return notes
 
 
 def _last_reviewed(numbers: list[int], v_new: int) -> int | None:
+    """Die zuletzt bewertete Vorversion – auch wenn das Review sie angenommen hat."""
     older = [n for n in sorted(set(numbers) | set(META)) if n < v_new]
-    cr = [n for n in older if META.get(n) and META[n].changes_requested]
-    if cr:
-        return cr[-1]
     rv = [n for n in older if META.get(n) and META[n].reviewed]
     return rv[-1] if rv else None
 

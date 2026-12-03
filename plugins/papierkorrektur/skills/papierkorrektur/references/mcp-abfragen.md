@@ -1,9 +1,11 @@
 # MCP-Abfragen für den MUNIFY DELEGATOR
 
 Werkzeuge: `whoami`, `graphql_schema`, `graphql_query` (Präfix je nach Installation), dazu
-das Werkzeug für **Korrekturentwürfe** (siehe unten) und `agenda_item_context` für Gremientext
-und Punkte zur Diskussion eines Themas (gremientext.md). Alle Abfragen laufen über
-`graphql_query` mit `conferenceId`. Getestet 2026-11.
+das Werkzeug für **Korrekturentwürfe** (siehe unten), `agenda_item_context` für Gremientext
+und Punkte zur Diskussion eines Themas (gremientext.md), `paper_reviews` für frühere Reviews
+eines Papiers und `agenda_item_papers` für die anderen Papiere eines Themas. Alle Werkzeuge
+und Abfragen nehmen die `conferenceId`. Getestet 2026-11, `paper_reviews` und
+`agenda_item_papers` 2026-12.
 
 ## Gotchas
 
@@ -13,8 +15,8 @@ und Punkte zur Diskussion eines Themas (gremientext.md). Alle Abfragen laufen ü
 - `Paper` lässt sich nicht nach Konferenz filtern – über Gremium → Tagesordnungspunkt gehen.
 - Staat einer Delegation: `delegation.assignedRole.nationAlpha3Code` (klein, z. B. `eth`).
   `name` ist bei Staaten meist `null`; bei NA (`kind` ≠ `NATION`) steht dort der Name.
-- `Paperreview.comments` und alle Personendaten sind **redacted**. Frühere Feedbacks sind
-  also nicht lesbar – nur Status-Übergänge und Zeitpunkte.
+- `Paperreview.comments` und alle Personendaten sind **redacted**. Den Text früherer
+  Reviews liefert `paper_reviews` (Namen der Reviewer maskiert), siehe unten.
 - `findNextPaperToReview` ist nur für das Papier-Team erlaubt (sonst FORBIDDEN).
 
 ## Deeplinks
@@ -34,7 +36,8 @@ Ins Dok kommt immer der Link zur **Korrekturseite**.
 | `Committeeagendaitem` | `id`, `title`, `teaserText`, `discussionPoints`, `committee`, `papers` |
 | `Committee` | `id`, `name`, `abbreviation` |
 
-Status: `DRAFT` → `SUBMITTED` → `CHANGES_REQUESTED` ⇄ `REVISED` → `ACCEPTED`.
+Status: `DRAFT` → `SUBMITTED` → `CHANGES_REQUESTED` ⇄ `REVISED` → `ACCEPTED`. Auch ein
+angenommenes Papier kann erneut eingereicht werden (`ACCEPTED` → `REVISED`).
 `content`: Positionspapier = TipTap-JSON, Arbeitspapier = Resolutions-JSON
 (`preamble[]`, `operative[]` mit verschachtelten `subclauses`).
 
@@ -151,13 +154,56 @@ Bei vielen Versionen den Inhalt nur für die neuesten laden, den Verlauf ohne `c
 }
 ```
 
-Ist die zuletzt bewertete Version (die mit Review `statusAfter: CHANGES_REQUESTED`) nicht
-unter den zwei neuesten, `neu` mit größerem `limit` erneut abfragen oder die Abfrage mit
+Ist die zuletzt bewertete Version (die mit dem jüngsten Review, egal ob Änderungen
+angefordert oder angenommen) nicht unter den zwei neuesten, `neu` mit größerem `limit` erneut abfragen oder die Abfrage mit
 allen Versionen nehmen – `papiertext.py --diff` meldet den Fall.
 
 **Erst- oder Zweitkorrektur** entscheiden die Reviews, nicht die Versionsnummer: Hat keine
 frühere Version ein Review, ist es eine Erstkorrektur (frühere Versionen waren Entwürfe oder
 ohne Bewertung). Verglichen wird immer mit der zuletzt bewerteten Version.
+
+## Frühere Reviews
+
+`paper_reviews` mit `conferenceId` und `paperId`. Antwort: `paper` (Typ, Status, Rolle,
+`agendaItemId`, `url`) und `versions` – **älteste zuerst**, je mit `reviews` (älteste
+zuerst):
+
+| Feld | Bedeutung |
+|---|---|
+| `reviewedAt` | Zeitpunkt des Reviews |
+| `statusBefore`, `statusAfter` | z. B. `SUBMITTED` → `CHANGES_REQUESTED`, `REVISED` → `ACCEPTED` |
+| `text` | Review-Text als Markdown; Grußnamen der Reviewer sind `[redacted]` |
+| `textWithheld` | `true`: Text ließ sich nicht sicher maskieren, `text` ist `null` |
+| `byYou` | das Review stammt von der aufrufenden Person |
+| `publishedAs` | Team-Name, unter dem es verschickt wurde (sonst `null`) |
+
+- Maßgeblich ist das **jüngste Review** über alle Versionen (letztes Element der letzten
+  Version mit Reviews). Sein `statusAfter` entscheidet: `CHANGES_REQUESTED` →
+  Zweitkorrektur, `ACCEPTED` → schon angenommen (SKILL.md, Schritt 2).
+- Blockzitate im Review-Text (`> …`) sind Stellen der **damaligen** Version – sie müssen
+  in der neuen nicht mehr vorkommen.
+- Andere Namen als die maskierten können im Text stehen (z. B. von Delegierten).
+  Nicht wiederholen, nicht ins Doc übernehmen.
+- Ist ein Review `textWithheld`, die Person bitten, den Text aus dem DELEGATOR einzufügen
+  (SKILL.md, Schritt 0).
+
+## Papiere eines Themas (vergleichbare Positionen)
+
+`agenda_item_papers` mit `conferenceId`, `agendaItemId` (vom Papier), `relatedTo` (das
+korrigierte Papier) und optional `textOf` (bis zu 10 `paperId`s). Antwort:
+
+- `messagingEnabled` – ob Delegationen sich im DELEGATOR schreiben können.
+- `relatedTo` – Rolle, Regionalgruppe und Subregion des korrigierten Papiers.
+- `papers` – alle Papiere, die Delegierte lesen können (keine Entwürfe), Positions- und
+  Arbeitspapiere, **nächste zuerst**. Je Papier: `paperId`, `type`, `status`, `role`
+  (alpha-3 klein, bei NA der Name), `roleKind`, `regionalGroup`, `region`, `subregion`,
+  `relation` (`neighbour` / `sameSubregion` / `sameRegionalGroup` / `null`), `version`,
+  `readUrl` (Leseansicht für Delegierte – **dieser** Link kommt ins Feedback),
+  `reviewUrl` (Korrekturseite) und `text`, wenn in `textOf` angefragt.
+- `relation` ist nur Geografie. Bündnisse, Blöcke und NA schätzt du selbst ein.
+
+Zwei Schritte: erst ohne `textOf` die Liste, dann mit `textOf` die Texte der Kandidaten
+(vergleichbare-positionen.md). `status` des anderen Papiers nie ins Feedback schreiben.
 
 Wenn eine Abfrage mit einem Feld- oder Filterfehler scheitert, schlag den Typ mit
 `graphql_schema` nach und korrigiere sie, statt zu raten.

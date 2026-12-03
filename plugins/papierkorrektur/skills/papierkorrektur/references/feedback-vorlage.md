@@ -27,7 +27,17 @@ Regeln gelten in jeder Form. Frei ist nur, wie der Text gebaut ist.
     freundliche Anregungen für die Konferenz.
   - Bei **Bitte überarbeiten**: klar sagen, dass eine Überarbeitung nötig ist, und dass
     man sich auf die neue Version freut.
-- Bei **Zweitkorrekturen**: auf die Punkte des letzten Feedbacks eingehen (umgesetzt / noch offen).
+- Bei **Zweitkorrekturen**: zuerst auf die Punkte des letzten Feedbacks eingehen. Umgesetzte
+  Punkte konkret anerkennen (gern mit Zitat der neuen Stelle), offene Punkte mit Bezug auf
+  das letzte Feedback („Im letzten Feedback hatten wir … angeregt; bisher steht dort …“).
+  Neue Punkte nur, wenn die Bewertung sie erlaubt (SKILL.md, Schritt 2), und dann als neu
+  kenntlich machen. Den Review-Text nicht wörtlich wiederholen.
+- Bei einem **schon angenommenen, erneut eingereichten** Papier: für die Verbesserung
+  danken, konkret sagen, was jetzt besser ist, und die erneute Annahme bestätigen. Offene
+  Wünsche nur als Anregungen. (Bei „Entscheidung nötig“ zwei Varianten, dokument-aufbau.md.)
+- **Vergleichbare Positionen** (nur Erstkorrektur, nur bei starkem Treffer): ein optionaler
+  Absatz vor dem Schluss nach [vergleichbare-positionen.md](vergleichbare-positionen.md).
+  Er zählt nicht zu den ~3 Kernpunkten und nicht zur Länge.
 - Sprache: einfach, freundlich, respektvoll im Sie; **Sätze < 25 Wörter**.
 - Länge: etwa **150–300 Wörter ohne Zitate**.
 - Nie die interne Checkliste, Etiketten („Kernpunkt 1“), Prozentwerte, den Namen der
