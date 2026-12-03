@@ -27,8 +27,9 @@ Eine Tabelle (Feld | Wert):
 - Delegation (Staat/NA, alpha-3)
 - Papiertyp
 - Version: „<N> (von <N>)“ und Status der Version
-- Korrektur: „Erstkorrektur“ (ggf. „Versionen 1–<N-1> waren Entwürfe“) oder
-  „Zweitkorrektur, zuletzt bewertet: Version <M>“; textgleiche Folgeversionen benennen
+- Korrektur: „Erstkorrektur“ (ggf. „Versionen 1–<N-1> waren Entwürfe“),
+  „Zweitkorrektur, zuletzt bewertet: Version <M>“ oder „Nach Annahme erneut eingereicht,
+  angenommen war: Version <M>“; textgleiche Folgeversionen benennen
   („Version 6 ist textgleich mit Version 5“). `papiertext.py` gibt diese Zeilen aus.
 - Erste Einreichung, letzte Änderung (Datum)
 - Bisherige Reviews: je Datum + Übergang, z. B. „15.04.2026 SUBMITTED → CHANGES_REQUESTED“, oder „keine“
@@ -36,16 +37,30 @@ Eine Tabelle (Feld | Wert):
 - Papier-ID
 
 ### 2. Was hat sich geändert (nur bei Zweitkorrektur)
-Nur wenn eine frühere Version **ein Review** hat. Entwürfe (`DRAFT`) und Versionen ohne
-Review zählen nicht – sonst fällt der Abschnitt weg, auch bei Version 6. Verglichen wird
-mit der **zuletzt bewerteten Version** (Review mit `statusAfter: CHANGES_REQUESTED`), nicht
-mit der direkten Vorversion; `papiertext.py --diff` macht das von selbst. Ist die neue
+Nur wenn eine frühere Version **ein Review** hat – auch wenn es angenommen hat. Entwürfe
+(`DRAFT`) und Versionen ohne Review zählen nicht – sonst fällt der Abschnitt weg, auch bei
+Version 6. Verglichen wird mit der **zuletzt bewerteten Version** (die mit dem jüngsten
+Review), nicht mit der direkten Vorversion; `papiertext.py --diff` macht das von selbst. Ist die neue
 Version textgleich mit der bewerteten, steht hier nur dieser eine Satz.
 
 Lead-Satz mit dem Kern („Abschnitt 5 neu geschrieben, Zusammenfassung gekürzt, sonst
 unverändert.“), dann die Tabelle aus `papiertext.py --diff` (Abschnitt | vorher | jetzt |
-Änderung). Keine Absatz-Diffs abdrucken. Darunter ein Satz zum früheren Feedback: woher
-du es kennst (von der Person mitgegeben) oder dass es nicht vorlag.
+Änderung). Keine Absatz-Diffs abdrucken.
+
+**Umsetzung des letzten Feedbacks** (Unterüberschrift, direkt danach). Quelle ist das
+jüngste Review aus `paper_reviews` (mcp-abfragen.md, „Frühere Reviews“); ein Satz dazu,
+von wann es ist und mit welchem Ergebnis („Review vom 12.11.2026: Änderungen angefordert“).
+Fehlte der Text (`textWithheld`) und die Person hat ihn nicht mitgegeben, steht hier nur
+das, und die Bewertung stützt sich auf den Diff.
+
+- Nach **Änderungen angefordert**: eine Tabelle Punkt aus dem Review | Stand | Beleg.
+  Punkt kurz in eigenen Worten (keine Namen), Stand **umgesetzt** / **teilweise** /
+  **offen**, Beleg als kurzes wörtliches Zitat aus der neuen Version oder „unverändert“.
+  Darunter eine Zeile „<x> von <y> Punkten umgesetzt“.
+- Nach **Annahme**: statt der Tabelle die Frage, ob das Papier schlechter geworden ist.
+  Entweder „Nicht schlechter geworden: <1 Satz, was besser wurde>“ oder eine Liste der
+  Verschlechterungen, je mit Zitat oder „gestrichen: <was>“. Die Verschlechterungen
+  bekommen zusätzlich `⚠ Warnung`-Kommentare am Papiertext.
 
 ### 3. Papiertext
 Der Text der bewerteten Version **wörtlich**, so wie `papiertext.py` ihn ausgibt:
@@ -90,7 +105,12 @@ Abschnittsüberschrift oder an den ersten Satz des Papiers.
   automatischen Formalprüfung übernehmen.
 - **Diskussionspunkte:** Liste der „Punkte zur Diskussion“ wörtlich aus `discussionPoints`
   (gremientext.md), je mit „behandelt in Abschnitt …“ oder „nicht behandelt“.
-- **Die drei Kernpunkte** als nummerierte Liste (dieselben wie in den Kommentaren).
+- **Die drei Kernpunkte** als nummerierte Liste (dieselben wie in den Kommentaren). Bei
+  Zweitkorrekturen sind das die offenen Punkte des letzten Reviews und höchstens neue
+  gravierende (SKILL.md, Schritt 2).
+- **Vergleichbare Positionen** (nur Erstkorrektur), eine Zeile:
+  „geprüft: <n> Papiere, kein starker Treffer“ oder „starker Treffer: <Staat> (<Nähe>, <was
+  sie teilen>)“ (vergleichbare-positionen.md).
 - Als letzte Zeile, klein: „Feedback-Form: <Form>“ (SKILL.md, Schritt 3) – nur für die
   vorsitzende Person, nicht im Feedback-Text.
 
@@ -99,11 +119,21 @@ Eine Zeile, fett, dann 1–2 Sätze Begründung:
 - **Bitte überarbeiten** (im DELEGATOR: „Änderungen anfordern“ / CHANGES_REQUESTED)
 - **Akzeptiert** (ACCEPTED) – darf kleinere Änderungswünsche enthalten; die dann als
   „Optional:“-Liste darunter.
+- **Entscheidung nötig** – nur bei einem schon angenommenen Papier, das schlechter geworden
+  ist. Statt einer Begründung: welche Verschlechterungen gegen eine erneute Annahme sprechen,
+  was dafür spricht, und der Hinweis, dass unten zwei Varianten stehen.
 
 ### 6. Feedback-Text
 Überschrift „Feedback-Text (zum Kopieren)“, ein Satz „Kann vor dem Einfügen angepasst
 werden.“, dann der Text nach `feedback-vorlage.md`. Wörtliche Zitate als Markdown-Blockzitate
 (`> …`), damit sie beim Kopieren als Zitat im DELEGATOR ankommen.
+
+- Gibt es einen starken Treffer bei den vergleichbaren Positionen, steht der optionale
+  Absatz mit seiner kursiven Kennzeichnungszeile vor dem Schluss
+  (vergleichbare-positionen.md, „Im Feedback-Text“).
+- Bei **Entscheidung nötig** zwei Unterüberschriften „Variante A: Akzeptiert“ und
+  „Variante B: Bitte überarbeiten“, je ein vollständiger Text. In Variante A stehen die
+  Verschlechterungen als freundliche Anregungen, in Variante B als Kernpunkte.
 
 ## Unsicherheiten
 

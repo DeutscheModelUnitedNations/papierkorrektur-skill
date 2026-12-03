@@ -138,6 +138,39 @@ class Versionen(Base):
         self.assertEqual(diff.returncode, 0, diff.stderr)
         self.assertIn("Keine bewertete Vorversion", diff.stdout)
 
+    def test_nach_annahme_erneut_eingereicht(self):
+        data = json.loads(fixture("antwort_zweitkorrektur.json"))
+        for v in data["data"]["paper"]["versions"]:
+            if v["version"] == 2:
+                v["reviews"][0]["statusAfter"] = "ACCEPTED"
+        out = run("-", stdin=json.dumps(data))
+        self.assertEqual(out.returncode, 0, out.stderr)
+        self.assertIn("Zweitkorrektur: zuletzt bewertet wurde Version 2.", out.stdout)
+        self.assertIn("Nach Annahme erneut eingereicht: Version 2 war schon angenommen.", out.stdout)
+
+    def test_diff_gegen_angenommene_statt_aeltere_abgelehnte_version(self):
+        data = json.loads(fixture("antwort_zweitkorrektur.json"))
+        versions = {v["version"]: v for v in data["data"]["paper"]["versions"]}
+        versions[1]["status"] = "SUBMITTED"
+        versions[1]["reviews"] = [{"statusBefore": "SUBMITTED", "statusAfter": "CHANGES_REQUESTED",
+                                   "createdAt": "2026-10-01T12:00:00Z"}]
+        versions[2]["reviews"] = [{"statusBefore": "REVISED", "statusAfter": "ACCEPTED",
+                                   "createdAt": "2026-10-02T12:00:00Z"}]
+        out = run("-", "--diff", stdin=json.dumps(data))
+        self.assertEqual(out.returncode, 0, out.stderr)
+        self.assertIn("# Änderungen Version 2 → 3", out.stdout)
+
+    def test_letztes_review_entscheidet(self):
+        data = json.loads(fixture("antwort_zweitkorrektur.json"))
+        for v in data["data"]["paper"]["versions"]:
+            if v["version"] == 2:
+                v["reviews"] = [
+                    {"statusAfter": "CHANGES_REQUESTED", "createdAt": "2026-10-05T12:00:00Z"},
+                    {"statusAfter": "ACCEPTED", "createdAt": "2026-10-02T12:00:00Z"},
+                ]
+        out = run("-", stdin=json.dumps(data))
+        self.assertNotIn("Nach Annahme", out.stdout)
+
     def test_unbekannte_version(self):
         out = run("antwort_zweitkorrektur.json", "--version", "9")
         self.assertEqual(out.returncode, 1)

@@ -22,6 +22,16 @@ Fehler und passende Textbausteine“ sind im Original noch in Arbeit und fehlen 
   niedrigere Priorität als Papiere anderer Teilnehmender.
   Zweitkorrektur heißt: Es gibt mindestens ein Review einer früheren Version. Maßgeblich
   sind die Reviews, nicht die Versionsnummer – Entwürfe (`DRAFT`) zählen nicht.
+  Neue Kritikpunkte im zweiten Anlauf nur zu neu geschriebenen Stellen oder bei
+  gravierenden Mängeln.
+- **Ergänzung der Projektleitung – schon angenommene Papiere:** Reicht eine Delegation ein
+  bereits angenommenes Papier verbessert erneut ein, wird es wieder angenommen, solange es
+  nicht schlechter geworden ist. Ist es schlechter geworden, entscheidet die vorsitzende
+  Person.
+- **Ergänzung der Projektleitung – vergleichbare Positionen:** Vertritt ein naheliegender
+  Staat oder Akteur im selben Thema eine klar ähnliche Position, darf die Erstkorrektur
+  darauf hinweisen und dazu ermutigen, das Papier zu lesen und Kontakt aufzunehmen. Das
+  bleibt die Ausnahme (nur bei starken Treffern).
 - Textbausteine nie wortgleich wiederverwenden; Feedback soll individuell wirken.
 
 ### Lob
