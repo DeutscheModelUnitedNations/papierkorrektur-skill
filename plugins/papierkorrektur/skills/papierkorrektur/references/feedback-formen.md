@@ -56,6 +56,12 @@ Der Einstieg betrifft den ersten Satz nach der Anrede, der Schluss den letzten S
 die Form selbst einen Anfang mit (Konferenzblick: die Szene), steht der gezogene Einstieg
 davor und bleibt kurz.
 
+Unabhängig von der Form gilt der wertschätzende Rahmen (feedback-vorlage.md, „Feste
+Regeln“): **Dank im ersten Absatz** und ein **ermutigender Schluss** („auf einem guten
+Weg“), bei guten, angenommenen Positionspapieren mit Vorfreude auf Debatte und
+Arbeitspapier. Ist der Einstieg nicht „mit Dank beginnen“, kommt der Dank im zweiten oder
+dritten Satz; der gezogene Schluss wird so formuliert, dass er die Ermutigung trägt.
+
 ## Die Formen
 
 ### Klassisch
@@ -159,10 +165,10 @@ die optionalen Wünsche als Anregungen für die Debatte. Bleibt eher am unteren 
 - passt nicht: wenn die optionalen Punkte zahlreich oder gewichtig sind (dann Am Papier entlang)
 
 Gerüst:
-- Glückwunsch zur Annahme, gleich am Anfang
+- Glückwunsch zur Annahme und Dank, gleich am Anfang
 - Lob mit Zitat
 - „Für die Debatte …“: Anregungen im Fließtext, je mit Zitat oder Ort und kurzem Warum
-- Schluss
+- Schluss: Vorfreude auf die Debatte und, beim Positionspapier, auf ein Arbeitspapier
 
 Beispielabsatz:
 > Herzlichen Glückwunsch, Ihr Papier ist angenommen! Am meisten überzeugt uns Ihr Vorschlag
@@ -184,6 +190,10 @@ höchstens **einmal pro Sitzung**, am besten gar nicht:
 - „Sie haben eine solide Grundlage geschaffen“, „wertvoller Beitrag“, „spannende Perspektive“
 - „Es ist wichtig zu beachten, dass …“, „Nicht nur …, sondern auch …“ als Satzgerüst
 - Dreierketten von Adjektiven („klar, präzise und überzeugend“)
+- Vergleiche mit anderen Teilnehmenden („als eines der wenigen Papiere“, „anders als
+  viele“) – nicht nur abgenutzt, sondern verboten (feedback-vorlage.md)
+- „Sie sind auf einem guten Weg“ wortgleich in jedem Text – den ermutigenden Schluss
+  jedes Mal anders und mit Bezug aufs Papier formulieren
 
 Auch eigene Wendungen nutzen sich ab: Hast du in der Sitzung einen Satzanfang schon benutzt,
 nimm beim nächsten Papier einen anderen.
