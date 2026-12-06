@@ -24,6 +24,7 @@ plugins/papierkorrektur/
     references/feedback-vorlage.md       # Feedback-Text an die Delegation: feste Regeln, Zitate
     references/feedback-formen.md        # Formen, Einstiege, Schlüsse (vom Skript gelesen), abgenutzte Wendungen
     references/vergleichbare-positionen.md # Hinweis auf Papiere naheliegender Staaten mit ähnlicher Position
+    references/ki-muster.md              # KI-Muster zum Gegenlesen des Feedback-Texts (nach blader/humanizer, MIT)
     scripts/papiertext.py                # Papier-JSON → Text, Wortzahlen, Formalprüfung, Versionsvergleich; --form
 scripts/lint_skill.py                    # Skill-Lint (Versionen, Frontmatter, Verweise; --tag)
 scripts/bump_version.py                  # Versionsnummer an allen Stellen setzen
