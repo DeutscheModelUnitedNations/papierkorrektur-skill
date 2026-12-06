@@ -103,36 +103,31 @@ Was tut es schon selbst?
 | UN Digital Library | Resolutionen, Abstimmungsverhalten des Landes in GV und SR, Reden | digitallibrary.un.org |
 | Generaldebatte der GV | jährliche Rede des Landes vor der Generalversammlung, gut für Prioritäten | gadebate.un.org |
 | UN Treaty Collection | welche Abkommen das Land unterzeichnet und ratifiziert hat | treaties.un.org |
-| Bertelsmann Transformation Index (BTI) | ausführliche Länderberichte zu Politik, Wirtschaft und Regierungsführung (rund 137 Staaten; nicht für etablierte OECD-Demokratien) | bti-project.org |
+| Bertelsmann Transformation Index (BTI) | ausführliche Länderberichte zu Politik, Wirtschaft und Regierungsführung (137 Staaten im Wandel; nicht für etablierte OECD-Demokratien) | bti-project.org |
+| Sustainable Governance Indicators (SGI) | das Gegenstück zum BTI für OECD- und EU-Staaten, gleiche Art Länderbericht | sgi-network.org |
+| Freedom House, „Freedom in the World“ | kürzere Länderberichte zu fast allen Staaten, Schwerpunkt politische Rechte und Freiheiten | freedomhouse.org |
 | Human Development Report (UNDP) | Entwicklungsstand im Vergleich | hdr.undp.org |
 | Auswärtiges Amt, Länderinformationen | kurzer Überblick auf Deutsch, auch zur Außenpolitik | auswaertiges-amt.de |
 | Außenministerium und Ständige Vertretung bei den VN | offizielle Positionen und Reden des Landes selbst | Website des Landes |
 
-Das CIA World Factbook gibt es seit Februar 2026 nicht mehr; nicht empfehlen. Passen
-Quellen nicht zum Thema oder zum Land (z. B. BTI bei Deutschland), weglassen. Nenne
-höchstens drei bis vier, die zum Papier passen. Steht im Gremientext eine Quellenliste,
-zuerst auf die verweisen.
+Das CIA World Factbook gibt es seit Februar 2026 nicht mehr; nicht empfehlen. BTI oder SGI
+je nach Land: Steht das Land im BTI, den BTI nennen, sonst (OECD/EU) die SGI. Passen
+Quellen nicht zum Thema oder zum Land, weglassen. Der Standardabsatz unten nennt nicht
+mehr als die drei VN-Quellen, einen Länderbericht und Freedom House; die übrigen Quellen
+der Tabelle nur, wenn sie für das Papier besonders passen. Steht im Gremientext eine
+Quellenliste, zuerst auf die verweisen.
 
-Testabsätze (Entwurf, noch nicht abgestimmt; Varianten wechseln, nicht wortgleich wiederholen).
-Im Feedback-Text stehen sie als normaler Absatz bzw. normale Liste, **nie als Blockzitat**
-(Blockzitate sind Stellen aus dem Papier):
+Standardabsatz (darf nach Baustein klingen; Wortlaut leicht variieren, BTI/SGI nach Land
+wählen). Im Feedback-Text steht er als normaler Absatz, **nie als Blockzitat** (Blockzitate
+sind Stellen aus dem Papier):
 
-> **Variante A (Fließtext):** Für die Überarbeitung lohnt sich ein genauerer Blick auf die
-> Position Ihres Landes. Ein guter Startpunkt ist die Rede Ihres Landes in der Generaldebatte
-> der Generalversammlung (gadebate.un.org): Dort steht, welche Themen Ihrer Regierung
-> wichtig sind. Wie Ihr Land bei früheren Resolutionen zum Thema abgestimmt hat, finden Sie
-> in der UN Digital Library (digitallibrary.un.org). Welche Abkommen es ratifiziert hat,
-> zeigt die UN Treaty Collection (treaties.un.org). Einen guten Überblick über Politik und
-> Wirtschaft Ihres Landes geben die Länderberichte des Bertelsmann Transformation Index
-> (bti-project.org).
-
-> **Variante B (kurze Liste):** Ein paar Quellen, die bei der Recherche zur Position Ihres
-> Landes helfen:
-> - UN Digital Library (digitallibrary.un.org): Resolutionen zum Thema und wie Ihr Land
->   abgestimmt hat
-> - Generaldebatte der Generalversammlung (gadebate.un.org): die jährliche Rede Ihres Landes
-> - Länderberichte des Bertelsmann Transformation Index (bti-project.org) oder die
->   Länderinformationen des Auswärtigen Amts: Hintergrund zu Politik und Wirtschaft
->
-> Besonders aufschlussreich sind die Stellen, an denen Ihr Land selbst spricht oder abstimmt.
-> Daraus lässt sich die Position meist gut ableiten.
+> Für die Überarbeitung lohnt sich ein genauerer Blick auf die Position Ihres Landes. Ein
+> guter Startpunkt ist die Rede Ihres Landes in der Generaldebatte der Generalversammlung
+> (gadebate.un.org): Dort steht, welche Themen Ihrer Regierung wichtig sind. Wie Ihr Land
+> bei früheren Resolutionen zum Thema abgestimmt hat, finden Sie in der UN Digital Library
+> (digitallibrary.un.org). Welche Abkommen es ratifiziert hat, zeigt die UN Treaty
+> Collection (treaties.un.org). Einen guten Überblick über Politik und Wirtschaft Ihres
+> Landes geben die Länderberichte des Bertelsmann Transformation Index (bti-project.org)
+> oder, für OECD- und EU-Staaten, der Sustainable Governance Indicators (sgi-network.org).
+> Kürzere Berichte mit Blick auf politische Rechte und Freiheiten finden Sie bei Freedom
+> House (freedomhouse.org).
