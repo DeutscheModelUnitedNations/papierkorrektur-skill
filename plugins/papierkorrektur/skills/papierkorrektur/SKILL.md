@@ -15,6 +15,7 @@ Lies vor der ersten Korrektur einer Sitzung:
 - [references/dokument-aufbau.md](references/dokument-aufbau.md) – was ins Doc kommt
 - [references/feedback-vorlage.md](references/feedback-vorlage.md) – der Feedback-Text: feste Regeln, Zitate, Grußformel im Entwurf
 - [references/feedback-formen.md](references/feedback-formen.md) – Formen, Einstiege und Schlüsse für den Feedback-Text, abgenutzte Wendungen
+- [references/ki-muster.md](references/ki-muster.md) – KI-Muster, auf die du den fertigen Feedback-Text gegenliest
 
 Bei Bedarf: [references/mcp-abfragen.md](references/mcp-abfragen.md) (getestete GraphQL-Abfragen,
 Deeplinks), [references/gremientext.md](references/gremientext.md) (Gremientext und Punkte
@@ -139,7 +140,8 @@ Bewerte nach dem [Korrekturleitfaden](references/korrekturleitfaden.md):
   `? Unsicher:` und erklärst kurz, was unklar ist und was die vorsitzende Person prüfen
   sollte (dokument-aufbau.md, „Unsicherheiten“).
 - KI-Verdacht nie als Tatsache: als `⚠ Warnung` mit konkreten Anzeichen, Entscheidung bei
-  der vorsitzenden Person.
+  der vorsitzenden Person. Anzeichen benennen hilft [ki-muster.md](references/ki-muster.md)
+  („Beim Papier selbst“); ein einzelnes Muster ist kein Beleg.
 
 **Zweitkorrektur (letztes Review: Änderungen angefordert).** Bewertet wird **in erster
 Linie, ob die Punkte des letzten Reviews umgesetzt sind**:
@@ -221,7 +223,10 @@ sonst klingt jedes Feedback gleich.
    einen starken Treffer bei den vergleichbaren Positionen, kommt der optionale Absatz vor
    den Schluss (vergleichbare-positionen.md, „Im Feedback-Text“). Im Doc ohne Signatur – die Grußformel kommt erst beim Anlegen
    des Entwurfs dazu (Schritt 5). Der Feedback-Text ist der letzte Abschnitt des Docs.
-6. **Zitate prüfen:** jedes Zitat gegen den Papiertext (exakt gleich, keine Marker).
+6. **Auf KI-Muster gegenlesen** nach [ki-muster.md](references/ki-muster.md): Muster
+   markieren, umschreiben, gegenprüfen. Blockzitate, feste Regeln und das Gerüst der Form
+   bleiben unangetastet; kein Kernpunkt geht verloren. Ins Doc kommt nur die Endfassung.
+7. **Zitate prüfen:** jedes Zitat gegen den Papiertext (exakt gleich, keine Marker).
 
 Die gewählte Form steht nicht im Feedback-Text, sondern als letzte Zeile im Abschnitt
 „Bewertung“ (dokument-aufbau.md), z. B. „Feedback-Form: Leitfragen“.
