@@ -189,5 +189,68 @@ class Eingaben(Base):
         self.assertIn("Kein Papierinhalt gefunden", out.stderr)
 
 
+class FeedbackForm(unittest.TestCase):
+    """Auswahl aus references/feedback-formen.md, Regeln aus dem Abschnitt „Szenen“."""
+
+    @classmethod
+    def setUpClass(cls) -> None:
+        cls.tabellen = pt.lese_auswahl()
+        cls.familie = {n: f for teil in cls.tabellen.values() for n, _, f in teil}
+        cls.szenen = {n for n, f in cls.familie.items() if f == pt.SZENE}
+
+    def ziehe(self, seed: int, **kw) -> dict[str, str]:
+        zeilen, _ = pt.waehle_form(kw.pop("klassifikation", None), kw.pop("ausser", []), seed, **kw)
+        return dict(z.split(": ", 1) for z in zeilen)
+
+    def test_tabellen_vollstaendig(self):
+        for teil in ("Formen", "Einstiege", "Schlüsse"):
+            self.assertTrue(self.tabellen[teil], teil)
+            for name, passt, familie in self.tabellen[teil]:
+                self.assertIn(pt._key(passt), ("beide", "akzeptiert", "ueberarbeiten"), name)
+                self.assertIn(familie, ("", pt.SZENE), name)
+        namen = [pt._key(n) for teil in self.tabellen.values() for n, _, _ in teil]
+        self.assertEqual(len(namen), len(set(namen)), "Namen müssen über alle Tabellen eindeutig sein")
+        self.assertIn("Kabinettssitzung", self.szenen)
+        self.assertIn("in der Kaffeepause beginnen", self.szenen)
+
+    def test_formen_haben_abschnitt(self):
+        text = pt.FORMEN_DATEI.read_text(encoding="utf-8")
+        for name, _, _ in self.tabellen["Formen"]:
+            self.assertIn(f"\n### {name}\n", text, name)
+
+    def test_ohne_szenen(self):
+        for seed in range(200):
+            gezogen = self.ziehe(seed, szenen=False)
+            self.assertFalse(set(gezogen.values()) & self.szenen, gezogen)
+
+    def test_keine_szene_nach_szene(self):
+        for seed in range(200):
+            self.assertNotIn(self.ziehe(seed, zuletzt="Kabinettssitzung")["Form"], self.szenen)
+
+    def test_szenenregeln(self):
+        szenenformen = 0
+        for seed in range(400):
+            g = self.ziehe(seed)
+            form_szene = g["Form"] in self.szenen
+            szenenformen += form_szene
+            if form_szene:
+                self.assertNotIn(g["Einstieg"], self.szenen, g)
+            if g["Schluss"] in self.szenen:
+                self.assertTrue(form_szene or g["Einstieg"] in self.szenen, g)
+        self.assertTrue(120 < szenenformen < 280, szenenformen)  # Familie zuerst: etwa die Hälfte
+
+    def test_klassifikation_und_ausser(self):
+        for seed in range(100):
+            g = self.ziehe(seed, klassifikation="akzeptiert", ausser=["Klassisch", "mit Dank beginnen"])
+            self.assertNotIn(g["Form"], ("Klassisch", "Leitfragen", "Roter Faden", "Werkstatt"))
+            self.assertNotEqual(g["Einstieg"], "mit Dank beginnen")
+
+    def test_cli(self):
+        r = run("--form", "--klassifikation", "ueberarbeiten", "--ohne-szenen", "--seed", "1")
+        self.assertEqual(r.returncode, 0, r.stderr)
+        self.assertRegex(r.stdout, r"^Form: .+\nEinstieg: .+\nSchluss: .+\n$")
+        self.assertNotEqual(run("--ohne-szenen").returncode, 0)
+
+
 if __name__ == "__main__":
     unittest.main()

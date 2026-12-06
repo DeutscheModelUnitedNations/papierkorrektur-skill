@@ -15,9 +15,10 @@ Aufrufe:
   papiertext.py antwort.json --version 2   eine bestimmte Version
   papiertext.py antwort.json --diff        Änderungen gegenüber der zuletzt bewerteten Version
   papiertext.py antwort.json --diff --version 3 --gegen 1
-  papiertext.py --form --klassifikation ueberarbeiten --ausser klassisch,leitfragen
+  papiertext.py --form --klassifikation ueberarbeiten --ausser klassisch,leitfragen --zuletzt leitfragen
                                            zufällige Feedback-Form, Einstieg und Schluss
-                                           (Listen aus references/feedback-formen.md)
+                                           (Listen aus references/feedback-formen.md;
+                                           --ohne-szenen: nichts Erzählerisches)
 
 Satzzeichen am Absatzende prüft das Skript bei Arbeitspapieren nicht: der DELEGATOR speichert
 sie nicht, die Vorschau setzt `,` `;` `.` selbst.
@@ -450,9 +451,9 @@ def _key(name: str) -> str:
     return re.sub(r"[^a-z0-9]", "", name)
 
 
-def lese_auswahl(pfad: Path = FORMEN_DATEI) -> dict[str, list[tuple[str, str]]]:
-    """Liest die Tabellen unter „## Auswahl“: {"Formen": [(Name, passt zu), …], …}."""
-    tabellen: dict[str, list[tuple[str, str]]] = {}
+def lese_auswahl(pfad: Path = FORMEN_DATEI) -> dict[str, list[tuple[str, str, str]]]:
+    """Liest die Tabellen unter „## Auswahl“: {"Formen": [(Name, passt zu, Familie), …], …}."""
+    tabellen: dict[str, list[tuple[str, str, str]]] = {}
     im_abschnitt, aktuell = False, None
     for zeile in pfad.read_text(encoding="utf-8").splitlines():
         if zeile.startswith("## "):
@@ -465,7 +466,8 @@ def lese_auswahl(pfad: Path = FORMEN_DATEI) -> dict[str, list[tuple[str, str]]]:
             zellen = [z.strip() for z in zeile.strip().strip("|").split("|")]
             if len(zellen) < 2 or zellen[0] == "Name" or set(zellen[0]) <= set("-: "):
                 continue
-            tabellen[aktuell].append((zellen[0], zellen[1]))
+            familie = zellen[2] if len(zellen) >= 4 else ""
+            tabellen[aktuell].append((zellen[0], zellen[1], "" if familie in ("–", "-") else familie))
     return tabellen
 
 
@@ -473,27 +475,50 @@ def _passt(passt_zu: str, klassifikation: str | None) -> bool:
     return klassifikation is None or _key(passt_zu) in ("beide", klassifikation)
 
 
-def waehle_form(klassifikation: str | None, ausser: list[str], seed: int | None) -> tuple[list[str], list[str]]:
-    """Gibt (Ausgabezeilen, Warnungen) zurück."""
+SZENE = "Szene"
+
+
+def waehle_form(klassifikation: str | None, ausser: list[str], seed: int | None,
+                zuletzt: str | None = None, szenen: bool = True) -> tuple[list[str], list[str]]:
+    """Gibt (Ausgabezeilen, Warnungen) zurück.
+
+    Regeln (references/feedback-formen.md, „Szenen“): erst die Familie ziehen, dann die Form;
+    nach einer Szenen-Form (--zuletzt) keine Szene; zu einer Szenen-Form kein Szenen-Einstieg;
+    Szenen-Schluss nur, wenn Form oder Einstieg eine Szene sind; --ohne-szenen schließt alle aus.
+    """
     tabellen = lese_auswahl()
     warnungen = []
     for teil in ("Formen", "Einstiege", "Schlüsse"):
         if not tabellen.get(teil):
             raise SystemExit(f"Tabelle „{teil}“ fehlt in {FORMEN_DATEI}.")
     rng = random.Random(seed)
-    formen = [n for n, p in tabellen["Formen"] if _passt(p, klassifikation)]
-    bekannt = {_key(n) for n, _ in tabellen["Formen"]}
+    bekannt = {_key(n) for teil in tabellen.values() for n, _, _ in teil}
     aus = {_key(a) for a in ausser if a.strip()}
     for a in sorted(aus - bekannt):
-        warnungen.append(f"Unbekannte Form in --ausser: {a} (bekannt: {', '.join(sorted(bekannt))})")
-    frei = [n for n in formen if _key(n) not in aus]
-    if not frei:
-        warnungen.append("Alle passenden Formen sind ausgeschlossen – Auswahl ohne --ausser.")
-        frei = formen
-    zeilen = [f"Form: {rng.choice(frei)}"]
-    for teil, etikett in (("Einstiege", "Einstieg"), ("Schlüsse", "Schluss")):
-        zeilen.append(f"{etikett}: {rng.choice([n for n, p in tabellen[teil] if _passt(p, klassifikation)])}")
-    return zeilen, warnungen
+        warnungen.append(f"Unbekannter Name in --ausser: {a} (bekannt: {', '.join(sorted(bekannt))})")
+    familie_von = {_key(n): f for n, _, f in tabellen["Formen"]}
+    if zuletzt and _key(zuletzt) not in familie_von:
+        warnungen.append(f"Unbekannte Form in --zuletzt: {zuletzt}")
+    szene_gesperrt = not szenen or familie_von.get(_key(zuletzt or "")) == SZENE
+
+    def kandidaten(teil: str, erlaubt) -> list[tuple[str, str]]:
+        passend = [(n, f) for n, p, f in tabellen[teil] if _passt(p, klassifikation) and erlaubt(f)]
+        frei = [(n, f) for n, f in passend if _key(n) not in aus]
+        if not frei:
+            if passend:
+                warnungen.append(f"{teil}: alle passenden sind ausgeschlossen – Auswahl ohne --ausser.")
+            frei = passend
+        return frei
+
+    formen = kandidaten("Formen", lambda f: not (szene_gesperrt and f == SZENE))
+    familien = sorted({f for _, f in formen})
+    familie = rng.choice(familien)
+    form = rng.choice([n for n, f in formen if f == familie])
+    einstieg, einstieg_familie = rng.choice(
+        kandidaten("Einstiege", lambda f: f != SZENE or (szenen and familie != SZENE)))
+    szene_im_text = SZENE in (familie, einstieg_familie)
+    schluss, _ = rng.choice(kandidaten("Schlüsse", lambda f: f != SZENE or szene_im_text))
+    return [f"Form: {form}", f"Einstieg: {einstieg}", f"Schluss: {schluss}"], warnungen
 
 
 def main() -> int:
@@ -508,19 +533,24 @@ def main() -> int:
                     help="zufällige Feedback-Form mit Einstieg und Schluss ziehen (keine Eingabe nötig)")
     ap.add_argument("--klassifikation", type=str.lower, choices=sorted(KLASSIFIKATIONEN),
                     help="mit --form: nur Formen, die zu akzeptiert bzw. ueberarbeiten passen")
-    ap.add_argument("--ausser", default="", help="mit --form: Formen ausschließen, kommagetrennt")
+    ap.add_argument("--ausser", default="",
+                    help="mit --form: Formen, Einstiege und Schlüsse ausschließen, kommagetrennt")
+    ap.add_argument("--zuletzt", help="mit --form: Form des vorigen Papiers (nach einer Szene keine Szene)")
+    ap.add_argument("--ohne-szenen", action="store_true",
+                    help="mit --form: keine erzählerischen Formen, Einstiege und Schlüsse (Familie Szene)")
     ap.add_argument("--seed", type=int, help="mit --form: fester Zufallswert (für Tests)")
     args = ap.parse_args()
 
     if args.form:
         zeilen, warnungen = waehle_form(KLASSIFIKATIONEN.get(args.klassifikation or ""),
-                                        args.ausser.split(","), args.seed)
+                                        args.ausser.split(","), args.seed,
+                                        zuletzt=args.zuletzt, szenen=not args.ohne_szenen)
         for w in warnungen:
             print(w, file=sys.stderr)
         print("\n".join(zeilen))
         return 0
-    if args.klassifikation or args.ausser or args.seed is not None:
-        ap.error("--klassifikation, --ausser und --seed gehen nur mit --form")
+    if args.klassifikation or args.ausser or args.seed is not None or args.zuletzt or args.ohne_szenen:
+        ap.error("--klassifikation, --ausser, --zuletzt, --ohne-szenen und --seed gehen nur mit --form")
 
     if args.stdin or not args.datei or args.datei == "-":
         raw = sys.stdin.read()

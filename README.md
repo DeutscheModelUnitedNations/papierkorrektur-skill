@@ -71,6 +71,12 @@ python3 plugins/papierkorrektur/skills/papierkorrektur/scripts/papiertext.py ant
 python3 plugins/papierkorrektur/skills/papierkorrektur/scripts/papiertext.py --form --klassifikation ueberarbeiten --seed 1
 ```
 
+Ohne erzählerische Formen (Szenen), wie es die Person wählt:
+
+```bash
+python3 plugins/papierkorrektur/skills/papierkorrektur/scripts/papiertext.py --form --klassifikation ueberarbeiten --ohne-szenen
+```
+
 Vor dem Push (läuft auch in der CI, `.github/workflows/lint.yml`):
 
 ```bash

@@ -62,6 +62,16 @@ Frag **nur bei echtem Zweifel** und dann alles in **einer** Rückfrage:
 - welches Gremium bzw. Thema,
 - Positionspapier oder Arbeitspapier (wenn beides offen ist und nichts gesagt wurde).
 
+**Erzählerische Formen – einmal pro Sitzung klären.** Manche Feedback-Formen, Einstiege und
+Schlüsse arbeiten mit kleinen Szenen (Kabinettssitzung, Flug zum Tagungsort, Kaffeepause;
+feedback-formen.md, „Szenen“). Das passt nicht zum Stil jeder korrigierenden Person. Geht
+aus dem Kontext (Memory, Projektanweisungen, frühere Nachricht) hervor, ob sie das mag,
+nimm das. Sonst frag **einmal**, bevor du den ersten Feedback-Text schreibst, z. B.: „Soll
+das Feedback auch mal erzählerisch sein, etwa mit einer kurzen Szene aus der
+Kabinettssitzung oder der Debatte, oder lieber immer sachlich?“ Steht ohnehin eine
+Rückfrage an, kommt die Frage dort mit hinein. „Sachlich“ heißt: in dieser Sitzung immer
+`--ohne-szenen`. Merk dir die Antwort und frag nicht erneut.
+
 Das frühere Feedback musst du nicht erfragen: `paper_reviews` liefert es (unten). Nur wenn
 ein Review dort `textWithheld: true` hat, fehlt sein Text – dann die Person bitten, ihn aus
 dem DELEGATOR einzufügen. „Ohne“ ist eine gültige Antwort.
@@ -222,13 +232,15 @@ sonst klingt jedes Feedback gleich.
    ändert die Form nichts.
 2. **Form ziehen:**
    ```bash
-   python3 <skill-ordner>/scripts/papiertext.py --form --klassifikation ueberarbeiten --ausser leitfragen,klassisch
+   python3 <skill-ordner>/scripts/papiertext.py --form --klassifikation ueberarbeiten --ausser leitfragen,klassisch,"mit Dank beginnen" --zuletzt leitfragen
    ```
    `--klassifikation akzeptiert|ueberarbeiten` nach Schritt 2. Bei „Entscheidung nötig“
-   ziehst du für jede der zwei Varianten eine Form mit der passenden Klassifikation. Unter `--ausser` alle Formen,
-   die du in dieser Sitzung schon benutzt hast. Das Skript gibt Form, Einstieg und Schluss aus.
-   Ohne Shell wählst du selbst eine Form, die in der Sitzung noch nicht vorkam, und nicht
-   Klassisch, wenn sie schon dran war.
+   ziehst du für jede der zwei Varianten eine Form mit der passenden Klassifikation. Unter
+   `--ausser` alle Formen, Einstiege und Schlüsse, die du in dieser Sitzung schon benutzt
+   hast; unter `--zuletzt` die Form des vorigen Papiers. Will die Person nichts
+   Erzählerisches (Schritt 0), immer mit `--ohne-szenen`. Das Skript gibt Form, Einstieg und
+   Schluss aus. Ohne Shell wählst du selbst nach denselben Regeln (feedback-formen.md,
+   „Szenen“): nichts, was in der Sitzung schon vorkam, nach einer Szene keine Szene.
 3. **Passt die Form offensichtlich nicht** zum Papier (feedback-formen.md, „passt nicht“),
    einmal neu ziehen, mit der unpassenden Form zusätzlich unter `--ausser`, und das in einem
    Halbsatz begründen. Nicht einfach auf Klassisch zurückfallen.
@@ -254,7 +266,8 @@ sonst klingt jedes Feedback gleich.
 7. **Zitate prüfen:** jedes Zitat gegen den Papiertext (exakt gleich, keine Marker).
 
 Die gewählte Form steht nicht im Feedback-Text, sondern als letzte Zeile im Abschnitt
-„Bewertung“ (dokument-aufbau.md), z. B. „Feedback-Form: Leitfragen“.
+„Bewertung“ (dokument-aufbau.md), z. B. „Feedback-Form: Leitfragen · Einstieg: mit einer
+Frage beginnen · Schluss: der wichtigste nächste Schritt“.
 
 Setze danach die `? Unsicher:`-Kommentare an Bewertung, Klassifikation und Feedback-Text,
 wo nötig (Unsicherheiten am Papiertext gehören schon zu den Kommentaren aus Schritt 2).
