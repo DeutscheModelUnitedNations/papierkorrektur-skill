@@ -113,7 +113,8 @@ Abschnittsüberschrift oder an den ersten Satz des Papiers.
 - **Vergleichbare Positionen** (nur Erstkorrektur), eine Zeile:
   „geprüft: <n> Papiere, kein starker Treffer“ oder „starker Treffer: <Staat> (<Nähe>, <was
   sie teilen>)“ (vergleichbare-positionen.md).
-- Als letzte Zeile, klein: „Feedback-Form: <Form>“ (SKILL.md, Schritt 3) – nur für die
+- Als letzte Zeile, klein: „Feedback-Form: <Form> · Einstieg: <Einstieg> · Schluss:
+  <Schluss>“ (SKILL.md, Schritt 3) – nur für die
   vorsitzende Person, nicht im Feedback-Text.
 
 ### 5. Klassifikation
