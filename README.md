@@ -24,6 +24,7 @@ plugins/papierkorrektur/
     references/feedback-vorlage.md       # Feedback-Text an die Delegation: feste Regeln, Zitate
     references/feedback-formen.md        # Formen, Einstiege, Schlüsse (vom Skript gelesen), abgenutzte Wendungen
     references/vergleichbare-positionen.md # Hinweis auf Papiere naheliegender Staaten mit ähnlicher Position
+    references/typische-probleme.md      # wiederkehrende Probleme (1:1-Abarbeitung, neue Fonds, Recherche, KI)
     references/ki-muster.md              # KI-Muster zum Gegenlesen des Feedback-Texts (nach blader/humanizer, MIT)
     scripts/papiertext.py                # Papier-JSON → Text, Wortzahlen, Formalprüfung, Versionsvergleich; --form
 scripts/lint_skill.py                    # Skill-Lint (Versionen, Frontmatter, Verweise; --tag)
@@ -86,7 +87,8 @@ python3 -m unittest discover -s tests -v
 Verweise in den Markdown-Dateien des Skills auf vorhandene Dateien zeigen. Die Tests in
 `tests/` prüfen `papiertext.py` gegen von Hand gebaute Beispielpapiere in `tests/fixtures/`.
 
-Offen: Abschnitte „Typische Fehler und Textbausteine“ des Korrekturleitfadens (im Original noch in Arbeit).
+Die Abschnitte „Typische Fehler und Textbausteine“ des Korrekturleitfadens sind im Original noch in Arbeit;
+was die Chairs bisher an Feedback gesammelt haben, steht in `references/typische-probleme.md`.
 
 ## Release
 

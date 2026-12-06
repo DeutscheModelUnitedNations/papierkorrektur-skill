@@ -203,7 +203,12 @@ korrigierte Papier) und optional `textOf` (bis zu 10 `paperId`s). Antwort:
 - `relation` ist nur Geografie. Bündnisse, Blöcke und NA schätzt du selbst ein.
 
 Zwei Schritte: erst ohne `textOf` die Liste, dann mit `textOf` die Texte der Kandidaten
-(vergleichbare-positionen.md). `status` des anderen Papiers nie ins Feedback schreiben.
+(vergleichbare-positionen.md).
+
+Dieselbe Liste (ohne `textOf`) beantwortet auch, ob die Delegation zum Thema **schon ein
+Arbeitspapier** hat (feedback-vorlage.md, Schluss bei guten, angenommenen
+Positionspapieren): Eintrag mit `type: WORKING_PAPER` und derselben `role` wie im
+`relatedTo`. Entwürfe sind nicht dabei; fehlt der Eintrag, gilt: noch keins eingereicht. `status` des anderen Papiers nie ins Feedback schreiben.
 
 Wenn eine Abfrage mit einem Feld- oder Filterfehler scheitert, schlag den Typ mit
 `graphql_schema` nach und korrigiere sie, statt zu raten.

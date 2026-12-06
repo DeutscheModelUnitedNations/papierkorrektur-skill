@@ -83,6 +83,8 @@ einem Etikett:
 - `⚠ Warnung:` – schwerer Mangel (Faktenfehler, falsche Perspektive, Anzeichen für KI-Text,
   Pflichtteil fehlt)
 - `? Unsicher:` – du bist dir bei der Einschätzung nicht sicher (siehe „Unsicherheiten“)
+- `Quelle:` – ein Fakt, den du per Recherche geprüft hast (SKILL.md, Schritt 1), mit Link;
+  kombinierbar, z. B. `⚠ Warnung (Quelle: …)`
 
 Ist eine Warnung zugleich Kernpunkt, beides kombinieren: `⚠ Warnung (Kernpunkt 1): …`.
 
@@ -128,9 +130,13 @@ Eine Zeile, fett, dann 1–2 Sätze Begründung:
 werden.“, dann der Text nach `feedback-vorlage.md`. Wörtliche Zitate als Markdown-Blockzitate
 (`> …`), damit sie beim Kopieren als Zitat im DELEGATOR ankommen.
 
-- Gibt es einen starken Treffer bei den vergleichbaren Positionen, steht der optionale
-  Absatz mit seiner kursiven Kennzeichnungszeile vor dem Schluss
-  (vergleichbare-positionen.md, „Im Feedback-Text“).
+- **Optionale Absätze** (vergleichbare Positionen, Umgang mit KI; feedback-vorlage.md,
+  „Optionale Absätze“) stehen vor dem Schluss als ganz normaler Absatz, **ohne
+  Kennzeichnungszeile** im Text. Gekennzeichnet werden sie nur durch einen Kommentar am
+  ersten Satz des Absatzes, Etikett `Optionaler Absatz (<Art>):`, z. B.
+  `Optionaler Absatz (Vergleich): vor dem Entwurf frage ich nach. Beleg bei Äthiopien: „…“`
+  oder `Optionaler Absatz (KI): nur wegen der ⚠ Warnung oben; vor dem Entwurf frage ich nach.`
+  Anker aus deinem eigenen Satz, nicht aus einem Zitat.
 - Bei **Entscheidung nötig** zwei Unterüberschriften „Variante A: Akzeptiert“ und
   „Variante B: Bitte überarbeiten“, je ein vollständiger Text. In Variante A stehen die
   Verschlechterungen als freundliche Anregungen, in Variante B als Kernpunkte.

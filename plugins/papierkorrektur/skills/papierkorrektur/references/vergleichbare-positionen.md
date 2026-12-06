@@ -59,24 +59,18 @@ Im Zweifel: kein Treffer. Höchstens **zwei** Papiere nennen, das stärkste zuer
   „starker Treffer: Äthiopien (Nachbar, beide fordern einen regionalen Wasserfonds)“ oder
   „geprüft: 6 Papiere, kein starker Treffer“. So sieht die vorsitzende Person, dass geprüft
   wurde.
-- Bei einem Treffer: ein Kommentar `? Unsicher (Vergleich):` am optionalen Absatz im
-  Feedback-Text. Er nennt die Belegstelle im anderen Papier (kurzes wörtliches Zitat), damit
+- Bei einem Treffer: ein Kommentar `Optionaler Absatz (Vergleich):` am ersten Satz des
+  Absatzes im Feedback-Text. Er sagt, dass der Absatz optional ist und du vor dem Entwurf
+  nachfragst, und nennt die Belegstelle im anderen Papier (kurzes wörtliches Zitat), damit
   die Person den Vergleich schnell prüfen kann.
 
 ## Im Feedback-Text
 
-Der Absatz steht **vor dem Schluss**, als eigener Absatz. Direkt davor steht im Doc eine
-kursive Kennzeichnungszeile, damit die vorsitzende Person ihn sofort sieht und leicht
-streichen kann:
-
-```markdown
-*Optionaler Absatz – vergleichbare Positionen (vor dem Anlegen des Entwurfs frage ich nach):*
-
-<der Absatz>
-```
-
-Die Kennzeichnungszeile kommt nie in den DELEGATOR-Entwurf. Ob der Absatz selbst hineinkommt,
-fragst du vor dem Anlegen nach (SKILL.md, Schritt 5).
+Der Absatz steht **vor dem Schluss**, als ganz normaler, eigener Absatz – **ohne
+Kennzeichnungszeile** im Text, damit nichts davon versehentlich mit ins Feedback rutscht.
+Dass er optional ist, sagt nur der Kommentar am Absatz (oben, „Im Doc“). Der Text muss
+ohne ihn glatt lesbar bleiben. Ob der Absatz hineinkommt, fragst du vor dem Anlegen nach
+(SKILL.md, Schritt 5).
 
 Inhalt des Absatzes (2–4 Sätze, Siezen, keine Etiketten):
 - welche Delegation(en) und **was** sie ähnlich sehen – konkret, gern mit kurzem Zitat aus

@@ -2,7 +2,8 @@
 
 Inhaltliche Fassung des „Vorläufigen Korrekturleitfadens“ von MUN-SH 2027. Er gilt für
 alle Korrekturen, bis ein konferenzeigener Leitfaden vorliegt. Die Abschnitte „Typische
-Fehler und passende Textbausteine“ sind im Original noch in Arbeit und fehlen hier.
+Fehler und passende Textbausteine“ sind im Original noch in Arbeit; was die Chairs bisher
+dazu gesammelt haben, steht in [typische-probleme.md](typische-probleme.md).
 
 ## Grundsätzliches
 
@@ -35,7 +36,8 @@ Fehler und passende Textbausteine“ sind im Original noch in Arbeit und fehlen 
 - Textbausteine nie wortgleich wiederverwenden; Feedback soll individuell wirken.
 
 ### Lob
-Wertschätzend und freundlich. Das Feedback enthält in der Regel ein **konkretes Lob, keine
+Wertschätzend und freundlich. Immer für das Einreichen bzw. Überarbeiten danken und am Ende
+ermutigen; nie mit anderen Teilnehmenden vergleichen (feedback-vorlage.md). Das Feedback enthält in der Regel ein **konkretes Lob, keine
 Floskel**, z. B. zu:
 - dem Stil des Papiers,
 - einem oder mehreren besonders gelungenen Abschnitten,
@@ -84,7 +86,8 @@ den Absätzen herstellen. Fehlende Überschriften sind also kein Mangel – nur 
 - [ ] Die **Bedeutung des Themas** für den repräsentierten Staat / die NA wird deutlich.
 - [ ] **Forderungen auf internationaler Ebene und Ziele für die Verhandlungen** werden proaktiv formuliert (Was will mein Staat erreichen?), inkl. Einschätzung zur internationalen Zusammenarbeit.
 - [ ] Nationale / internationale **Gesetze, Maßnahmen und Bündnisse** werden nicht nur genannt, sondern **erklärt und eingeordnet**.
-- [ ] Es werden **konkrete Maßnahmen** vorgeschlagen, die auf internationaler Ebene angewandt werden können. Die reine Forderung nach neuen Gremien/Kommissionen oder allgemeinen Finanzierungsinstrumenten ist **ungenügend**.
+- [ ] Es werden **konkrete Maßnahmen** vorgeschlagen, die auf internationaler Ebene angewandt werden können. Die reine Forderung nach neuen Gremien/Kommissionen oder allgemeinen Finanzierungsinstrumenten ist **ungenügend**. Statt eines neuen Fonds erst einen bestehenden prüfen (typische-probleme.md).
+- [ ] **Schwerpunkte erkennbar:** Das Papier zeigt, welche Punkte für den Staat / die NA am wichtigsten sind, statt die Punkte zur Diskussion 1:1 und gleichgewichtet abzuarbeiten (typische-probleme.md).
 - [ ] Geschrieben aus **Regierungsperspektive**, nicht aus zivilgesellschaftlicher (außer bei NA), oppositioneller oder eigener Perspektive.
 - [ ] **Diplomatischer Sprachstil** wird eingehalten.
 - [ ] **Keine spürbaren inhaltlichen Widersprüche.**
