@@ -26,6 +26,11 @@ Regeln gelten in jeder Form. Frei ist nur, wie der Text gebaut ist.
   schon ein Arbeitspapier eingereicht hat (`agenda_item_papers`, mcp-abfragen.md); dann
   stattdessen sagen, dass wir uns auf ihr Arbeitspapier freuen. Gilt nicht bei
   Arbeitspapieren und nicht bei knapp angenommenen Papieren mit vielen offenen Wünschen.
+- **Hinweis auf Rückfragen** bei **Bitte überarbeiten** (Pflicht bei Neufassung und
+  Duplikat, sonst empfohlen), als eigener kurzer Satz vor dem Schluss: „Bei Rückfragen
+  erreichen Sie das Vorsitzteam oder die Gremienberatung über die Nachrichtenfunktion im
+  DELEGATOR.“ Der Satz darf nach Baustein klingen; Wortlaut höchstens leicht variieren.
+  Bei Akzeptiert nur, wenn es passt.
 - **Im Doc keine Signatur.** Die Grußformel mit Name und Rolle kommt erst beim Anlegen des
   Entwurfs dazu (siehe unten).
 - **Keine Vergleiche mit anderen Teilnehmenden.** Nicht „als eines der wenigen Papiere“,
@@ -85,9 +90,10 @@ Regeln gelten in jeder Form. Frei ist nur, wie der Text gebaut ist.
   KI-Verdacht ist Sache der vorsitzenden Person. Erlaubt ist nur der allgemeine, optionale
   Absatz zum Umgang mit KI (typische-probleme.md, „Umgang mit KI“).
 - **Typische Probleme** (1:1 abgearbeitete Punkte zur Diskussion, neue Fonds, flache
-  Recherche, KI, kein echtes Positionspapier) behandelst du nach
-  [typische-probleme.md](typische-probleme.md). Beim Fall „Kein echtes Positionspapier“
-  ersetzt das Gerüst dort die Kernpunkte; alle anderen festen Regeln gelten weiter.
+  Recherche, KI, kein echtes Positionspapier, Duplikat) behandelst du nach
+  [typische-probleme.md](typische-probleme.md). Bei den Fällen „Kein echtes
+  Positionspapier“ und „Doppelt eingereichtes Papier“ ersetzt das Gerüst dort die
+  Kernpunkte; alle anderen festen Regeln gelten weiter.
 - Die Zitatregeln unten gelten immer.
 
 ## Frei (Sache der Form)

@@ -118,7 +118,8 @@ Diskussionspunkten eine kurze Liste „Warum kein echtes Positionspapier“ mit 
 6. **Kurze Tipps für die neue Fassung**, 2–4 Punkte, passend zum Fall: z. B. aus Sicht der
    Regierung nach außen schreiben, mit der Bedeutung des Themas für das Land beginnen,
    zwei oder drei Schwerpunkte setzen, konkrete Vorschläge für die Resolution machen.
-7. Ermutigender Schluss mit Vorfreude auf die neue Fassung – wie immer mit Nutzen für die
+7. Hinweis auf Rückfragen über die Nachrichtenfunktion (feedback-vorlage.md).
+8. Ermutigender Schluss mit Vorfreude auf die neue Fassung – wie immer mit Nutzen für die
    Delegation („…, damit Sie gut vorbereitet in die Debatte gehen“).
 
 Beispielton:
@@ -126,6 +127,43 @@ Beispielton:
 > Region. Ein Positionspapier ist aber eine öffentliche Erklärung Ihrer Regierung zu einem
 > Thema. Ihr Text behandelt beide Themen des Gremiums und liest sich eher wie eine interne
 > Strategie für die Verhandlungen.
+
+## Doppelt eingereichtes Papier
+
+**Erkennen:** Dieselbe Delegation hat im selben Thema zwei Papiere desselben Typs
+(`agenda_item_papers`: gleiche `role`, gleicher `type`, andere `paperId`; mcp-abfragen.md).
+Meist hat das ältere schon ein Review, und das neuere ist die Überarbeitung, als neues
+Papier eingereicht statt als neue Version. Welches das ursprüngliche ist, zeigen Reviews
+und Versionen (älteres Papier, mit Feedback). Ist das nicht eindeutig, oder sind die Texte
+offensichtlich verschiedene Papiere (z. B. falsches Thema gewählt), normal korrigieren und
+`? Unsicher:` an die Klassifikation.
+
+**Gewicht:** keine inhaltliche Korrektur des Duplikats. Klassifikation **Bitte überarbeiten
+(Duplikat)**. Grund: Das Feedback baut auf den Änderungen seit der letzten Version auf, und
+das geht nur im selben Papier.
+
+**Im Doc:** Metadaten wie immer, dazu der Deeplink zum ursprünglichen Papier. Papiertext
+ohne Kommentare. Unter „Bewertung“ nur: „Duplikat von <Papier> (<Version>, letztes Review
+<Status>)“ und keine Zeile zur Feedback-Form.
+
+**Feedback-Text:** kurz (etwa 80–150 Wörter), freundlich, ohne Vorwurf. Gerüst:
+1. Anrede und Dank für die Überarbeitung.
+2. Was passiert ist: Die neue Fassung kam als neues Papier statt als neue Version des
+   ursprünglichen Papiers.
+3. **Bitte:** den Text ins ursprüngliche Papier übertragen und dort erneut einreichen, gern
+   mit Link (`readUrl`) zum ursprünglichen Papier.
+4. **Warum**, mit Nutzen für die Delegation: Das Feedback baut auf den Änderungen seit der
+   letzten Version auf, so sehen wir, was sich getan hat, und Sie bekommen ein Feedback,
+   das genau daran anknüpft.
+5. **Ankündigung:** Das doppelte Papier wird gelöscht.
+6. Hinweis auf Rückfragen über die Nachrichtenfunktion (feedback-vorlage.md).
+7. Kurzer ermutigender Schluss (Vorfreude auf die Version im ursprünglichen Papier).
+
+Beispielton:
+> Ihre überarbeitete Fassung ist bei uns als neues Papier angekommen, nicht als neue Version
+> Ihres ursprünglichen Positionspapiers. Bitte übertragen Sie den Text dorthin und reichen
+> Sie ihn dort erneut ein. So können wir genau sehen, was sich seit dem letzten Feedback
+> geändert hat. Das doppelte Papier löschen wir anschließend.
 
 ## Inhaltlich flaches Papier
 

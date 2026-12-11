@@ -124,7 +124,8 @@ Checkliste, Diskussionspunkten, Kernpunkten und vergleichbaren Positionen nur di
 ### 5. Klassifikation
 Eine Zeile, fett, dann 1–2 Sätze Begründung:
 - **Bitte überarbeiten** (im DELEGATOR: „Änderungen anfordern“ / CHANGES_REQUESTED);
-  beim Fall „Kein echtes Positionspapier“ als „**Bitte überarbeiten (Neufassung)**“
+  beim Fall „Kein echtes Positionspapier“ als „**Bitte überarbeiten (Neufassung)**“, beim
+  doppelt eingereichten Papier als „**Bitte überarbeiten (Duplikat)**“
 - **Akzeptiert** (ACCEPTED) – darf kleinere Änderungswünsche enthalten; die dann als
   „Optional:“-Liste darunter.
 - **Entscheidung nötig** – nur bei einem schon angenommenen Papier, das schlechter geworden

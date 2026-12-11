@@ -210,6 +210,11 @@ Arbeitspapier** hat (feedback-vorlage.md, Schluss bei guten, angenommenen
 Positionspapieren): Eintrag mit `type: WORKING_PAPER` und derselben `role` wie im
 `relatedTo`. Entwürfe sind nicht dabei; fehlt der Eintrag, gilt: noch keins eingereicht. `status` des anderen Papiers nie ins Feedback schreiben.
 
+Ebenso, ob ein Papier **doppelt eingereicht** ist (typische-probleme.md): ein anderer
+Eintrag mit derselben `role` und demselben `type` wie das korrigierte Papier. Dessen
+Reviews und Versionen dann mit „Ein Papier mit allen Versionen“ und `paper_reviews` holen,
+um das ursprüngliche Papier zu bestimmen.
+
 Wenn eine Abfrage mit einem Feld- oder Filterfehler scheitert, schlag den Typ mit
 `graphql_schema` nach und korrigiere sie, statt zu raten.
 
