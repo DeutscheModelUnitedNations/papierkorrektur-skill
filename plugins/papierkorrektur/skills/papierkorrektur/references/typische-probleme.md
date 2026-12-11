@@ -79,6 +79,58 @@ Beispielton:
 > der Debatte vertreten Sie Ihre Position aber frei. Je mehr Sie selbst formulieren, desto
 > sicherer werden Sie dabei.
 
+## Kein echtes Positionspapier
+
+**Erkennen:** Der Text ist kein Regierungsstatement zu einem Thema, sondern etwas anderes.
+Typische Fälle (einer reicht, wenn er deutlich ist):
+- **interne Verhandlungsstrategie** statt öffentlicher Position: Taktik, rote Linien „nur
+  für uns“, Ablaufpläne für die Sitzung, Anweisungen an die eigene Delegation;
+- **weit zu lang:** etwa das Doppelte der 300–500 Wörter oder mehr. Leicht zu lang ist ein
+  normaler Kernpunkt, kein Fall hierfür;
+- **beide Themen des Gremiums in einem Papier;**
+- **offensichtlich KI-generiert:** viele deutliche Anzeichen zugleich (ki-muster.md, „Beim
+  Papier selbst“), wie immer nur als `⚠ Warnung` mit Belegen, nie als Tatsache.
+
+**Gewicht:** keine inhaltliche Korrektur. Keine Kernpunkte, keine Checkliste, keine
+gezogene Form. Klassifikation **Bitte überarbeiten** – gemeint ist eine Neufassung. Im
+Zweifel, ob der Fall vorliegt, normal korrigieren und `? Unsicher:` an die Klassifikation.
+
+**Im Doc:** Papiertext wie immer, die Anzeichen als `⚠ Warnung`-Kommentare an den
+passenden Stellen (wenige, die deutlichsten). Unter „Bewertung“ statt Checkliste und
+Diskussionspunkten eine kurze Liste „Warum kein echtes Positionspapier“ mit Belegen
+(Wortzahl, Stellen). Vergleichbare Positionen entfallen.
+
+**Feedback-Text:** aufbauend und wertschätzend, eher kurz (etwa 150–250 Wörter). Gerüst:
+1. Anrede und Dank – für die Arbeit, die sichtbar im Text steckt, gern mit einem konkreten
+   Detail.
+2. **Begründung**, freundlich und konkret: warum das (noch) kein Positionspapier ist. Ein
+   Positionspapier ist ein öffentliches Statement der Regierung zu **einem** Thema, etwa
+   300–500 Wörter. Ohne Blockzitate auskommen, wenn keins nötig ist; wenn doch, gelten die
+   Zitatregeln.
+3. **Eigene Worte zählen:** In der Debatte vertritt die Delegation ihre Position selbst,
+   und dafür hilft ein Papier, das sie selbst formuliert hat. Ohne Vorwurf, nie „das ist
+   KI-generiert“ (feedback-vorlage.md).
+4. **Klare Ansage „ein Positionspapier pro Thema“.** Bei beiden Themen in einem Papier: die
+   Neufassung zu diesem Thema als neue Version **dieses** Papiers einreichen, für das
+   andere Thema ein eigenes Papier beim anderen Thema.
+5. **Link zum Guide-Artikel**, was ein Positionspapier ist. Für MUN-SH:
+   https://guide.dmun.de/mun-sh/was-ist-ein-positionspapier-gv-sh/ (geschrieben für die
+   Generalversammlung; bei anderen MUN-SH-Gremien trotzdem nutzen und `? Unsicher:` setzen,
+   ob es einen passenderen Artikel gibt). Bei anderen Konferenzen ohne bekannten Artikel
+   den Link weglassen und per `? Unsicher:` die vorsitzende Person bitten, einen zu
+   ergänzen – keinen Link erfinden.
+6. **Kurze Tipps für die neue Fassung**, 2–4 Punkte, passend zum Fall: z. B. aus Sicht der
+   Regierung nach außen schreiben, mit der Bedeutung des Themas für das Land beginnen,
+   zwei oder drei Schwerpunkte setzen, konkrete Vorschläge für die Resolution machen.
+7. Ermutigender Schluss mit Vorfreude auf die neue Fassung – wie immer mit Nutzen für die
+   Delegation („…, damit Sie gut vorbereitet in die Debatte gehen“).
+
+Beispielton:
+> In Ihrem Text steckt viel Vorbereitung, besonders zu den Interessen Ihres Landes in der
+> Region. Ein Positionspapier ist aber eine öffentliche Erklärung Ihrer Regierung zu einem
+> Thema. Ihr Text behandelt beide Themen des Gremiums und liest sich eher wie eine interne
+> Strategie für die Verhandlungen.
+
 ## Inhaltlich flaches Papier
 
 **Erkennen:** Das Papier bleibt allgemein. Es nennt kaum Fakten zum eigenen Land, keine

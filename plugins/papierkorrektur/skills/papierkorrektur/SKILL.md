@@ -15,7 +15,7 @@ Lies vor der ersten Korrektur einer Sitzung:
 - [references/dokument-aufbau.md](references/dokument-aufbau.md) – was ins Doc kommt
 - [references/feedback-vorlage.md](references/feedback-vorlage.md) – der Feedback-Text: feste Regeln, Zitate, Grußformel im Entwurf
 - [references/feedback-formen.md](references/feedback-formen.md) – Formen, Einstiege und Schlüsse für den Feedback-Text, abgenutzte Wendungen
-- [references/typische-probleme.md](references/typische-probleme.md) – wiederkehrende Probleme (1:1 abgearbeitete Punkte zur Diskussion, neue Fonds, flache Recherche, KI) und wie das Feedback damit umgeht
+- [references/typische-probleme.md](references/typische-probleme.md) – wiederkehrende Probleme (1:1 abgearbeitete Punkte zur Diskussion, neue Fonds, flache Recherche, KI, kein echtes Positionspapier) und wie das Feedback damit umgeht
 - [references/ki-muster.md](references/ki-muster.md) – KI-Muster, auf die du den fertigen Feedback-Text gegenliest
 
 Bei Bedarf: [references/mcp-abfragen.md](references/mcp-abfragen.md) (getestete GraphQL-Abfragen,
@@ -40,6 +40,11 @@ Papiere naheliegender Staaten mit ähnlicher Position).
 - **Zitate sind wörtlich und immer Blockzitate.** Der DELEGATOR findet Zitate nur bei exakt
   gleichem Text. Jede wörtliche Stelle aus dem Papier steht als Blockzitat, auch kurze
   Fragmente – nie nur in Anführungszeichen im Fließtext (feedback-vorlage.md, „Zitate“).
+- **Änderungen der Person sind Goldstandard.** Was die korrigierende Person im Doc selbst
+  geändert hat, bleibt bei jeder späteren Überarbeitung wortgleich stehen – nie
+  zurückschreiben, umformulieren, „glätten“ oder weglassen (Abschnitt „Überarbeiten auf
+  Wunsch“ unten).
+- **Geschlechtsneutral formulieren**, im Feedback-Text und im Doc (feedback-vorlage.md).
 - Sprache: Deutsch, außer das Papier oder die Person nutzt eine andere.
 
 ## Schritt 0 – Papiere bestimmen und laden
@@ -171,6 +176,13 @@ Bewerte nach dem [Korrekturleitfaden](references/korrekturleitfaden.md):
   Punkte zur Diskussion 1:1 abgearbeitet ohne erkennbare Schwerpunkte (voller Kernpunkt),
   Forderung nach einem neuen Fonds statt eines bestehenden, inhaltlich flaches Papier
   (Standardabsatz mit Recherchetipps).
+- **Kein echtes Positionspapier** (z. B. interne Verhandlungsstrategie statt
+  Regierungsstatement, weit über der Länge, beide Themen des Gremiums in einem Papier,
+  offensichtlich KI-generiert): **keine inhaltliche Korrektur**, keine Kernpunkte, keine
+  gezogene Form. Stattdessen **Bitte überarbeiten** mit einem kurzen, wertschätzenden Text,
+  der um eine Neufassung bittet ([typische-probleme.md](references/typische-probleme.md),
+  „Kein echtes Positionspapier“). Im Zweifel, ob der Fall vorliegt, normal korrigieren
+  und `? Unsicher:` an die Klassifikation.
 
 **Zweitkorrektur (letztes Review: Änderungen angefordert).** Bewertet wird **in erster
 Linie, ob die Punkte des letzten Reviews umgesetzt sind**:
@@ -225,6 +237,9 @@ Klassifikation:
 
 ## Schritt 3 – Feedback-Text
 
+Beim Fall „Kein echtes Positionspapier“ (Schritt 2) entfallen Form, Einstieg und Schluss:
+Der Text folgt dem Gerüst in typische-probleme.md; Schritte 6 und 7 gelten trotzdem.
+
 Inhalt und Bewertung stehen vor der Form fest. Variiert wird nur, wie der Text gebaut ist –
 sonst klingt jedes Feedback gleich.
 
@@ -249,7 +264,9 @@ sonst klingt jedes Feedback gleich.
 5. **Text schreiben** nach den festen Regeln in [feedback-vorlage.md](references/feedback-vorlage.md)
    und dem Gerüst der Form in [feedback-formen.md](references/feedback-formen.md): Anrede
    „Ehrenwerte Delegation <Staat>,“, durchgehend Siezen, Dank im ersten Absatz, konkretes
-   Lob, die ~3 Kernpunkte mit wörtlichen Blockzitaten, je mit Warum und Vorschlag,
+   Lob, die ~3 Kernpunkte mit wörtlichen Blockzitaten, je mit Warum und Vorschlag – der
+   Vorschlag mit dem Nutzen für die Delegation verknüpft („…, so haben Sie im Gremium eine
+   bessere Verhandlungsgrundlage“; feedback-vorlage.md, „Vorschläge mit Motivation“),
    Klassifikation klar erkennbar, ermutigender Schluss („auf einem guten Weg“). Keine
    Vergleiche mit anderen Teilnehmenden. Bei einem guten, angenommenen Positionspapier im
    Schluss die Vorfreude auf Debatte und Arbeitspapier; vorher mit `agenda_item_papers`
@@ -272,6 +289,27 @@ Frage beginnen · Schluss: der wichtigste nächste Schritt“.
 Setze danach die `? Unsicher:`-Kommentare an Bewertung, Klassifikation und Feedback-Text,
 wo nötig (Unsicherheiten am Papiertext gehören schon zu den Kommentaren aus Schritt 2).
 
+## Überarbeiten auf Wunsch
+
+Bittet die Person, etwas am Doc zu ändern („mach den Schluss kürzer“, „nimm Punkt 2 raus“,
+„schreib das Feedback neu“), oder überarbeitest du ein Doc aus einem anderen Grund:
+
+1. **Doc frisch lesen**, nicht aus dem Gedächtnis arbeiten. Alles, was anders ist als deine
+   letzte Fassung, hat die Person **von Hand geändert**.
+2. **Händische Änderungen sind Goldstandard.** Sie bleiben wortgleich stehen, auch wenn sie
+   einer Regel dieses Skills widersprechen (abgenutzte Wendung, Satzlänge, KI-Muster,
+   Form). Nicht zurückschreiben, nicht umformulieren, nicht kürzen, nicht verschieben. Hat
+   die Person etwas gelöscht, kommt es nicht wieder.
+3. **Nur ändern, worum gebeten wurde.** Der Rest des Docs bleibt, wie er ist. Schreibst du
+   einen Abschnitt neu, baust du die händischen Änderungen darin unverändert ein.
+4. **Widerspricht der Wunsch einer händischen Änderung** (z. B. „schreib den Text neu“,
+   und die Person hatte einen Absatz selbst formuliert), frag kurz nach, ob ihr Absatz
+   bleiben soll – im Zweifel bleibt er.
+5. **Für die Sitzung lernen:** Ändert die Person wiederholt dasselbe (eine Wendung, den
+   Ton, die Länge), übernimm das für die nächsten Papiere der Sitzung.
+
+Dasselbe gilt in Schritt 5: Maßgeblich ist immer die Fassung im Doc.
+
 ## Schritt 4 – Mini-Zusammenfassung im Chat
 
 Pro Papier ein kurzer Block, sonst nichts:
@@ -287,7 +325,9 @@ Bei Zweitkorrekturen eine Zeile „Letztes Feedback: <x> von <y> Punkten umgeset
 „Entscheidung nötig“ statt der Klassifikation „**Entscheidung nötig** – war angenommen,
 ist aber in <kurz> schlechter geworden“. Gibt es einen optionalen Absatz zu vergleichbaren
 Positionen: „Optional: Hinweis auf <Staat(en)> mit ähnlicher Position“; beim Absatz zum
-Umgang mit KI: „Optional: Absatz zum Umgang mit KI“.
+Umgang mit KI: „Optional: Absatz zum Umgang mit KI“. Beim Fall „Kein echtes
+Positionspapier“ statt Stärken und Schwächen eine Zeile „Kein echtes Positionspapier:
+<Grund>, Bitte um Neufassung“.
 
 Bei mehreren Papieren eins nach dem anderen; übersprungene Papiere (Einführungspapier,
 kein Gremientext) mit Grund nennen.
@@ -309,7 +349,8 @@ gilt die Zustimmung nur für die genannten; „alle“ heißt alle aus dieser Ru
    Mustermann, Vorsitz Menschenrechtsrat‘)“. Merk dir die Antwort für alle weiteren
    Entwürfe der Sitzung und frag nicht erneut. Will die Person keine Grußformel, lass sie weg.
 2. **Doc neu lesen.** Lies den Abschnitt „Feedback-Text“ (und die Klassifikation) frisch aus
-   dem Doc – die Person hat ihn vielleicht geändert. Nimm diese Fassung, nicht deine eigene.
+   dem Doc – die Person hat ihn vielleicht geändert. Nimm diese Fassung, nicht deine eigene,
+   und übernimm sie wortgleich (Abschnitt „Überarbeiten auf Wunsch“).
    Offene `? Unsicher:`-Kommentare nicht stillschweigend übergehen: Ist einer noch offen und
    betrifft den Feedback-Text, kurz nachfragen, ob er so bleiben soll.
    - **Optionale Absätze** (vergleichbare Positionen, Umgang mit KI): Steht einer noch im

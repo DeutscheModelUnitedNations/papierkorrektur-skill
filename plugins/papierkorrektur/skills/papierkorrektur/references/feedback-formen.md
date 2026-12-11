@@ -54,8 +54,8 @@ eintragen, nicht im Skript. Namen müssen über alle drei Tabellen eindeutig sei
 | mit dem Ergebnis beginnen | beide | – | gleich sagen: angenommen bzw. eine Überarbeitung ist nötig |
 | mit einer Frage beginnen | beide | – | eine echte Frage, die das Papier aufwirft und die der Text beantwortet |
 | mit dem Leseeindruck beginnen | beide | – | was beim ersten Lesen hängen bleibt, in einem ehrlichen Satz |
-| in der Kaffeepause beginnen | beide | Szene | eine andere Delegation spricht Sie auf dem Flur an und sucht Partner |
-| mit der Pressekonferenz beginnen | beide | Szene | eine Journalistin fragt, was Ihr Land hier erreichen will – in einem Satz |
+| in der Kaffeepause beginnen | beide | Szene | eine andere Delegation spricht Sie auf dem Flur an und sucht Partnerländer |
+| mit der Pressekonferenz beginnen | beide | Szene | jemand von der Presse fragt, was Ihr Land hier erreichen will – in einem Satz |
 
 ### Schlüsse
 
@@ -67,7 +67,7 @@ eintragen, nicht im Skript. Namen müssen über alle drei Tabellen eindeutig sei
 | der wichtigste nächste Schritt | Überarbeiten | – | den einen Punkt nennen, mit dem die Delegation anfangen sollte |
 | Glückwunsch und Vorfreude auf die Konferenz | Akzeptiert | – | herzlich, mit Bezug auf das Thema |
 | eine Frage zum Weiterdenken | beide | – | eine offene Frage für die Vorbereitung, dann die Ermutigung |
-| ein Tipp für die Vorbereitung | beide | – | ein praktischer Rat jenseits des Papiers (Rede üben, Partner ansprechen) |
+| ein Tipp für die Vorbereitung | beide | – | ein praktischer Rat jenseits des Papiers (Rede üben, Partnerländer ansprechen) |
 | zurück zur Szene | beide | Szene | die Anfangsszene noch einmal aufgreifen, diesmal mit gutem Ausgang |
 
 Der Einstieg betrifft den ersten Satz nach der Anrede, der Schluss den letzten Satz. Bringt
@@ -98,9 +98,10 @@ Für jede Szene gilt:
 
 - **Kurz:** 2–3 Sätze, dann geht es um das Papier. Die Szene ist der Anlass, nicht der Inhalt.
 - **Sie-Perspektive:** „Sie sitzen …“, „Ihre Delegation wird gefragt …“.
-- **Rollen statt Namen:** „Ihre Außenministerin“, „eine Journalistin“, „die Delegation
-  Brasiliens“. Nie echte Personen beim Namen, nie erfundene Zitate echter Politikerinnen
-  und Politiker.
+- **Rollen statt Namen, geschlechtsneutral:** „Ihr Außenministerium“, „Ihre Regierung“,
+  „jemand von der Presse“, „die Delegation Brasiliens“ (feedback-vorlage.md,
+  „Geschlechtsneutral formulieren“). Nie echte Personen beim Namen, nie erfundene Zitate
+  aus echter Politik.
 - **Keine erfundenen Fakten.** Was die Regierung will, wie das Land abgestimmt hat, wer
   verbündet ist: nur, was im Papier oder im Gremientext steht. Sonst als Frage („Was würde
   Ihre Regierung antworten?“).
@@ -290,8 +291,8 @@ Beispielabsatz:
 
 ### Kabinettssitzung
 
-Bevor die Delegation abreist, liest die Regierung das Papier. Die Außenministerin (oder ein
-anderes Kabinettsmitglied, je nach Thema) stellt Fragen: Wofür kämpfen wir dort? Wo können
+Bevor die Delegation abreist, liest die Regierung das Papier. Das Außenministerium (oder ein
+anderes Ressort, je nach Thema) stellt Fragen: Wofür kämpfen wir dort? Wo können
 wir nachgeben? Was haben wir schon unterschrieben? Die Kernpunkte sind die Antworten, die
 das Papier noch schuldig bleibt. Bei Akzeptiert: Das Kabinett gibt grünes Licht, mit ein
 oder zwei Wünschen für die Verhandlung.
@@ -299,7 +300,7 @@ oder zwei Wünschen für die Verhandlung.
 - passt: Position unklar, Bedeutung des Themas für das Land fehlt, keine Prioritäten
   (Punkte zur Diskussion 1:1 abgearbeitet, typische-probleme.md), Interessen oder rote
   Linien fehlen; Positions- und Arbeitspapiere
-- passt nicht: bei reinen Formfehlern; bei Nichtstaatlichen Akteuren (dann „Ihr Vorstand“
+- passt nicht: bei reinen Formfehlern; bei Nichtstaatlichen Akteuren (dann „die Leitung Ihrer Organisation“
   o. Ä. nur, wenn es wirklich passt, sonst neu ziehen)
 
 Gerüst:
@@ -309,8 +310,8 @@ Gerüst:
 - Klassifikation klar, Schluss
 
 Beispielabsatz:
-> Stellen Sie sich vor, Ihr Papier liegt vor der Abreise auf dem Kabinettstisch. Ihre
-> Außenministerin liest es und fragt: „Was ist uns hier am wichtigsten?“ Bisher fällt die
+> Stellen Sie sich vor, Ihr Papier liegt vor der Abreise auf dem Kabinettstisch. Im
+> Außenministerium liest man es und fragt: „Was ist uns hier am wichtigsten?“ Bisher fällt die
 > Antwort schwer, denn alle Punkte stehen gleichberechtigt nebeneinander.
 
 ### Briefingmappe
@@ -355,7 +356,7 @@ Gerüst:
 - Klassifikation klar, Schluss
 
 Beispielabsatz:
-> Die Vorsitzende erteilt Ihnen das Wort, Sie haben 90 Sekunden. Dieser Satz aus Ihrem
+> Der Vorsitz erteilt Ihnen das Wort, Sie haben 90 Sekunden. Dieser Satz aus Ihrem
 > Papier würde sofort zeigen, wofür Ihr Land steht:
 
 ### Ein Jahr später
@@ -426,7 +427,10 @@ höchstens **einmal pro Sitzung**, am besten gar nicht:
 - Vergleiche mit anderen Teilnehmenden („als eines der wenigen Papiere“, „anders als
   viele“) – nicht nur abgenutzt, sondern verboten (feedback-vorlage.md)
 - „Stellen Sie sich vor …“ als Anfang jeder Szene – auch Szenen brauchen wechselnde
-  Einstiege („Auf dem Flug nach …“, „Die Vorsitzende erteilt Ihnen das Wort.“)
+  Einstiege („Auf dem Flug nach …“, „Der Vorsitz erteilt Ihnen das Wort.“)
+- derselbe Nutzen-Nachsatz bei jedem Kernpunkt („…, so haben Sie eine bessere
+  Verhandlungsgrundlage“) – die Motivation gehört dazu (feedback-vorlage.md), aber jedes
+  Mal anders und passend zum Punkt
 - „Sie sind auf einem guten Weg“ wortgleich in jedem Text – den ermutigenden Schluss
   jedes Mal anders und mit Bezug aufs Papier formulieren
 

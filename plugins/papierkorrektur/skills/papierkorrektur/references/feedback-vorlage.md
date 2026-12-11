@@ -38,7 +38,31 @@ Regeln gelten in jeder Form. Frei ist nur, wie der Text gebaut ist.
   - was gemeint ist – mit **wörtlichem Zitat** der Stelle als Blockzitat
     (bei fehlenden Inhalten statt Zitat sagen, wo es hingehört),
   - **warum** es wichtig ist / **wofür** man es auf der Konferenz braucht,
-  - ein **konkreter Vorschlag**, was zu tun ist.
+  - ein **konkreter Vorschlag**, was zu tun ist – **mit dem Nutzen für die Delegation
+    verknüpft** (unten, „Vorschläge mit Motivation“).
+- **Vorschläge mit Motivation:** Jede Bitte um eine Änderung sagt, was die Delegation selbst
+  davon hat – auf der Konferenz, in der Debatte, beim Verhandeln. So wird klar, dass sie das
+  Papier für sich verbessert, nicht für den Vorsitz. Der Nutzen ist konkret und passt zum
+  Punkt, z. B.:
+  - „Wenn Sie hier ein bestehendes Programm nennen, haben Sie im Gremium eine noch bessere
+    Verhandlungsgrundlage.“
+  - „Ein Blick auf das Abstimmungsverhalten Ihres Landes macht Ihre Position in der Debatte
+    runder – und Sie sind auf Rückfragen vorbereitet.“
+  - „Mit zwei klaren Schwerpunkten wissen Sie in den Verhandlungen sofort, wofür Sie kämpfen
+    und wo Sie nachgeben können.“
+
+  Den Nutzen nicht jedes Mal gleich anhängen: Wortlaut und Stellung wechseln (mal als
+  Nachsatz, mal vorweg als Ziel, mal als Frage). Nicht: „damit Ihr Papier angenommen wird“,
+  „damit wir zufrieden sind“ – der Nutzen liegt auf der Konferenz, nicht bei der Korrektur.
+- **Geschlechtsneutral formulieren**, wo es geht – Rollen eher als Funktion oder Tätigkeit
+  statt als Personenbezeichnung: „vermittelnde Rolle“ oder „Vermittlung“ statt
+  „Vermittlerin“/„Vermittler“, „Partnerländer“ oder „Partnerschaften“ statt „Partner“,
+  „Geberländer“ statt „Geber“, „eine führende Rolle“ statt „Vorreiter“, „der Vorsitz“ oder
+  „das Vorsitzteam“ statt „die Vorsitzende“, „Delegierte“ und „Teilnehmende“ statt
+  „Teilnehmer“. Kein Gendersternchen o. Ä. nötig – die neutrale Form reicht. Die Delegation
+  selbst ist immer „Ihre Delegation“ bzw. „Sie“. Geschlecht und Pronomen der Delegierten
+  kennt der Skill nicht (Personendaten sind `[redacted]`) und fragt auch nicht danach.
+  Gilt auch für Kommentare und Bewertung im Doc. Zitate aus dem Papier bleiben wörtlich.
 - **Klassifikation klar erkennbar:**
   - Bei **Akzeptiert**: Glückwunsch zur Annahme, Lob, und die optionalen Wünsche als
     freundliche Anregungen für die Konferenz.
@@ -61,7 +85,9 @@ Regeln gelten in jeder Form. Frei ist nur, wie der Text gebaut ist.
   KI-Verdacht ist Sache der vorsitzenden Person. Erlaubt ist nur der allgemeine, optionale
   Absatz zum Umgang mit KI (typische-probleme.md, „Umgang mit KI“).
 - **Typische Probleme** (1:1 abgearbeitete Punkte zur Diskussion, neue Fonds, flache
-  Recherche, KI) behandelst du nach [typische-probleme.md](typische-probleme.md).
+  Recherche, KI, kein echtes Positionspapier) behandelst du nach
+  [typische-probleme.md](typische-probleme.md). Beim Fall „Kein echtes Positionspapier“
+  ersetzt das Gerüst dort die Kernpunkte; alle anderen festen Regeln gelten weiter.
 - Die Zitatregeln unten gelten immer.
 
 ## Frei (Sache der Form)

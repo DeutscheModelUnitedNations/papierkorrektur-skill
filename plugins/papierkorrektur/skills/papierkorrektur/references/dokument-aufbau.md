@@ -117,9 +117,14 @@ Abschnittsüberschrift oder an den ersten Satz des Papiers.
   <Schluss>“ (SKILL.md, Schritt 3) – nur für die
   vorsitzende Person, nicht im Feedback-Text.
 
+Beim Fall „Kein echtes Positionspapier“ (typische-probleme.md) stehen hier statt
+Checkliste, Diskussionspunkten, Kernpunkten und vergleichbaren Positionen nur die Liste
+„Warum kein echtes Positionspapier“ mit Belegen und keine Zeile zur Feedback-Form.
+
 ### 5. Klassifikation
 Eine Zeile, fett, dann 1–2 Sätze Begründung:
-- **Bitte überarbeiten** (im DELEGATOR: „Änderungen anfordern“ / CHANGES_REQUESTED)
+- **Bitte überarbeiten** (im DELEGATOR: „Änderungen anfordern“ / CHANGES_REQUESTED);
+  beim Fall „Kein echtes Positionspapier“ als „**Bitte überarbeiten (Neufassung)**“
 - **Akzeptiert** (ACCEPTED) – darf kleinere Änderungswünsche enthalten; die dann als
   „Optional:“-Liste darunter.
 - **Entscheidung nötig** – nur bei einem schon angenommenen Papier, das schlechter geworden
