@@ -113,12 +113,8 @@ Diskussionspunkten eine kurze Liste „Warum kein echtes Positionspapier“ mit 
 4. **Klare Ansage „ein Positionspapier pro Thema“.** Bei beiden Themen in einem Papier: die
    Neufassung zu diesem Thema als neue Version **dieses** Papiers einreichen, für das
    andere Thema ein eigenes Papier beim anderen Thema.
-5. **Link zum Guide-Artikel**, was ein Positionspapier ist. Für MUN-SH:
-   https://guide.dmun.de/mun-sh/was-ist-ein-positionspapier-gv-sh/ (geschrieben für die
-   Generalversammlung; bei anderen MUN-SH-Gremien trotzdem nutzen und `? Unsicher:` setzen,
-   ob es einen passenderen Artikel gibt). Bei anderen Konferenzen ohne bekannten Artikel
-   den Link weglassen und per `? Unsicher:` die vorsitzende Person bitten, einen zu
-   ergänzen – keinen Link erfinden.
+5. **Hinweis auf den Guide**, was ein Positionspapier ist – nur als Wort „Guide“, ohne
+   Link und ohne Adresse, z. B. „Was ein Positionspapier ausmacht, steht im Guide.“
 6. **Kurze Tipps für die neue Fassung**, 2–4 Punkte, passend zum Fall: z. B. aus Sicht der
    Regierung nach außen schreiben, mit der Bedeutung des Themas für das Land beginnen,
    zwei oder drei Schwerpunkte setzen, konkrete Vorschläge für die Resolution machen.
