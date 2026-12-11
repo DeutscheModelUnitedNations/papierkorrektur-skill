@@ -61,7 +61,9 @@ Weiterhin gilt: Teilnehmende sollen keine Copy-Paste-Papiere aus ChatGPT o. Ä. 
 Bei offensichtlich KI-generierten Papieren dürfen Chairs die inhaltliche Korrektur dieses
 und aller weiteren Papiere der Person verweigern. Claude stellt so einen Verdacht nie als
 Tatsache dar, sondern nennt im Dok die konkreten Anzeichen und überlässt die Entscheidung
-der vorsitzenden Person.
+der vorsitzenden Person. Ist der Text offensichtlich kein echtes Positionspapier, bittet das
+Feedback ohne inhaltliche Korrektur um eine Neufassung (typische-probleme.md, „Kein echtes
+Positionspapier“).
 
 ## Positionspapier
 

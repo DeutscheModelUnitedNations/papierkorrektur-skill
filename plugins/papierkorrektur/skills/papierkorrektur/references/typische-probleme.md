@@ -79,6 +79,92 @@ Beispielton:
 > der Debatte vertreten Sie Ihre Position aber frei. Je mehr Sie selbst formulieren, desto
 > sicherer werden Sie dabei.
 
+## Kein echtes Positionspapier
+
+**Erkennen:** Der Text ist kein Regierungsstatement zu einem Thema, sondern etwas anderes.
+Typische Fälle (einer reicht, wenn er deutlich ist):
+- **interne Verhandlungsstrategie** statt öffentlicher Position: Taktik, rote Linien „nur
+  für uns“, Ablaufpläne für die Sitzung, Anweisungen an die eigene Delegation;
+- **weit zu lang:** etwa das Doppelte der 300–500 Wörter oder mehr. Leicht zu lang ist ein
+  normaler Kernpunkt, kein Fall hierfür;
+- **beide Themen des Gremiums in einem Papier;**
+- **offensichtlich KI-generiert:** viele deutliche Anzeichen zugleich (ki-muster.md, „Beim
+  Papier selbst“), wie immer nur als `⚠ Warnung` mit Belegen, nie als Tatsache.
+
+**Gewicht:** keine inhaltliche Korrektur. Keine Kernpunkte, keine Checkliste, keine
+gezogene Form. Klassifikation **Bitte überarbeiten** – gemeint ist eine Neufassung. Im
+Zweifel, ob der Fall vorliegt, normal korrigieren und `? Unsicher:` an die Klassifikation.
+
+**Im Doc:** Papiertext wie immer, die Anzeichen als `⚠ Warnung`-Kommentare an den
+passenden Stellen (wenige, die deutlichsten). Unter „Bewertung“ statt Checkliste und
+Diskussionspunkten eine kurze Liste „Warum kein echtes Positionspapier“ mit Belegen
+(Wortzahl, Stellen). Vergleichbare Positionen entfallen.
+
+**Feedback-Text:** aufbauend und wertschätzend, eher kurz (etwa 150–250 Wörter). Gerüst:
+1. Anrede und Dank – für die Arbeit, die sichtbar im Text steckt, gern mit einem konkreten
+   Detail.
+2. **Begründung**, freundlich und konkret: warum das (noch) kein Positionspapier ist. Ein
+   Positionspapier ist ein öffentliches Statement der Regierung zu **einem** Thema, etwa
+   300–500 Wörter. Ohne Blockzitate auskommen, wenn keins nötig ist; wenn doch, gelten die
+   Zitatregeln.
+3. **Eigene Worte zählen:** In der Debatte vertritt die Delegation ihre Position selbst,
+   und dafür hilft ein Papier, das sie selbst formuliert hat. Ohne Vorwurf, nie „das ist
+   KI-generiert“ (feedback-vorlage.md).
+4. **Klare Ansage „ein Positionspapier pro Thema“.** Bei beiden Themen in einem Papier: die
+   Neufassung zu diesem Thema als neue Version **dieses** Papiers einreichen, für das
+   andere Thema ein eigenes Papier beim anderen Thema.
+5. **Hinweis auf den Guide**, was ein Positionspapier ist – nur als Wort „Guide“, ohne
+   Link und ohne Adresse, z. B. „Was ein Positionspapier ausmacht, steht im Guide.“
+6. **Kurze Tipps für die neue Fassung**, 2–4 Punkte, passend zum Fall: z. B. aus Sicht der
+   Regierung nach außen schreiben, mit der Bedeutung des Themas für das Land beginnen,
+   zwei oder drei Schwerpunkte setzen, konkrete Vorschläge für die Resolution machen.
+7. Hinweis auf Rückfragen über die Nachrichtenfunktion (feedback-vorlage.md).
+8. Ermutigender Schluss mit Vorfreude auf die neue Fassung, wenn es passt mit Nutzen für
+   die Delegation („…, damit Sie gut vorbereitet in die Debatte gehen“).
+
+Beispielton:
+> In Ihrem Text steckt viel Vorbereitung, besonders zu den Interessen Ihres Landes in der
+> Region. Ein Positionspapier ist aber eine öffentliche Erklärung Ihrer Regierung zu einem
+> Thema. Ihr Text behandelt beide Themen des Gremiums und liest sich eher wie eine interne
+> Strategie für die Verhandlungen.
+
+## Doppelt eingereichtes Papier
+
+**Erkennen:** Dieselbe Delegation hat im selben Thema zwei Papiere desselben Typs
+(`agenda_item_papers`: gleiche `role`, gleicher `type`, andere `paperId`; mcp-abfragen.md).
+Meist hat das ältere schon ein Review, und das neuere ist die Überarbeitung, als neues
+Papier eingereicht statt als neue Version. Welches das ursprüngliche ist, zeigen Reviews
+und Versionen (älteres Papier, mit Feedback). Ist das nicht eindeutig, oder sind die Texte
+offensichtlich verschiedene Papiere (z. B. falsches Thema gewählt), normal korrigieren und
+`? Unsicher:` an die Klassifikation.
+
+**Gewicht:** keine inhaltliche Korrektur des Duplikats. Klassifikation **Bitte überarbeiten
+(Duplikat)**. Grund: Das Feedback baut auf den Änderungen seit der letzten Version auf, und
+das geht nur im selben Papier.
+
+**Im Doc:** Metadaten wie immer, dazu der Deeplink zum ursprünglichen Papier. Papiertext
+ohne Kommentare. Unter „Bewertung“ nur: „Duplikat von <Papier> (<Version>, letztes Review
+<Status>)“ und keine Zeile zur Feedback-Form.
+
+**Feedback-Text:** kurz (etwa 80–150 Wörter), freundlich, ohne Vorwurf. Gerüst:
+1. Anrede und Dank für die Überarbeitung.
+2. Was passiert ist: Die neue Fassung kam als neues Papier statt als neue Version des
+   ursprünglichen Papiers.
+3. **Bitte:** den Text ins ursprüngliche Papier übertragen und dort erneut einreichen, gern
+   mit Link (`readUrl`) zum ursprünglichen Papier.
+4. **Warum**, mit Nutzen für die Delegation: Das Feedback baut auf den Änderungen seit der
+   letzten Version auf, so sehen wir, was sich getan hat, und Sie bekommen ein Feedback,
+   das genau daran anknüpft.
+5. **Ankündigung:** Das doppelte Papier wird gelöscht.
+6. Hinweis auf Rückfragen über die Nachrichtenfunktion (feedback-vorlage.md).
+7. Kurzer ermutigender Schluss (Vorfreude auf die Version im ursprünglichen Papier).
+
+Beispielton:
+> Ihre überarbeitete Fassung ist bei uns als neues Papier angekommen, nicht als neue Version
+> Ihres ursprünglichen Positionspapiers. Bitte übertragen Sie den Text dorthin und reichen
+> Sie ihn dort erneut ein. So können wir genau sehen, was sich seit dem letzten Feedback
+> geändert hat. Das doppelte Papier löschen wir anschließend.
+
 ## Inhaltlich flaches Papier
 
 **Erkennen:** Das Papier bleibt allgemein. Es nennt kaum Fakten zum eigenen Land, keine

@@ -26,6 +26,11 @@ Regeln gelten in jeder Form. Frei ist nur, wie der Text gebaut ist.
   schon ein Arbeitspapier eingereicht hat (`agenda_item_papers`, mcp-abfragen.md); dann
   stattdessen sagen, dass wir uns auf ihr Arbeitspapier freuen. Gilt nicht bei
   Arbeitspapieren und nicht bei knapp angenommenen Papieren mit vielen offenen Wünschen.
+- **Hinweis auf Rückfragen** bei **Bitte überarbeiten** (Pflicht bei Neufassung und
+  Duplikat, sonst empfohlen), als eigener kurzer Satz vor dem Schluss: „Bei Rückfragen
+  erreichen Sie das Vorsitzteam oder die Gremienberatung über die Nachrichtenfunktion im
+  DELEGATOR.“ Der Satz darf nach Baustein klingen; Wortlaut höchstens leicht variieren.
+  Bei Akzeptiert nur, wenn es passt.
 - **Im Doc keine Signatur.** Die Grußformel mit Name und Rolle kommt erst beim Anlegen des
   Entwurfs dazu (siehe unten).
 - **Keine Vergleiche mit anderen Teilnehmenden.** Nicht „als eines der wenigen Papiere“,
@@ -39,29 +44,65 @@ Regeln gelten in jeder Form. Frei ist nur, wie der Text gebaut ist.
     (bei fehlenden Inhalten statt Zitat sagen, wo es hingehört),
   - **warum** es wichtig ist / **wofür** man es auf der Konferenz braucht,
   - ein **konkreter Vorschlag**, was zu tun ist.
+- **Vorschläge mit Motivation – nur wo es gut passt:** Ab und zu, wenn es sich anbietet,
+  verknüpfst du einen Vorschlag mit dem, was die Delegation selbst davon hat – auf der
+  Konferenz, in der Debatte, beim Verhandeln. So wird klar, dass sie das Papier für sich
+  verbessert, nicht für den Vorsitz. **Nicht bei jedem Punkt:** meist ein-, höchstens
+  zweimal pro Text, gern auch gar nicht. Der Nutzen ist konkret und passt zum Punkt, z. B.:
+  - „Wenn Sie hier ein bestehendes Programm nennen, haben Sie im Gremium eine noch bessere
+    Verhandlungsgrundlage.“
+  - „Ein Blick auf das Abstimmungsverhalten Ihres Landes macht Ihre Position in der Debatte
+    runder – und Sie sind auf Rückfragen vorbereitet.“
+  - „Mit zwei klaren Schwerpunkten wissen Sie in den Verhandlungen sofort, wofür Sie kämpfen
+    und wo Sie nachgeben können.“
+
+  Wortlaut und Stellung wechseln (mal als Nachsatz, mal vorweg als Ziel, mal als Frage).
+  Nicht: „damit Ihr Papier angenommen wird“,
+  „damit wir zufrieden sind“ – der Nutzen liegt auf der Konferenz, nicht bei der Korrektur.
+- **Geschlechtsneutral formulieren**, wo es geht – Rollen eher als Funktion oder Tätigkeit
+  statt als Personenbezeichnung: „vermittelnde Rolle“ oder „Vermittlung“ statt
+  „Vermittlerin“/„Vermittler“, „Partnerländer“ oder „Partnerschaften“ statt „Partner“,
+  „Geberländer“ statt „Geber“, „eine führende Rolle“ statt „Vorreiter“, „der Vorsitz“ oder
+  „das Vorsitzteam“ statt „die Vorsitzende“, „Delegierte“ und „Teilnehmende“ statt
+  „Teilnehmer“. Kein Gendersternchen o. Ä. nötig – die neutrale Form reicht. Die Delegation
+  selbst ist immer „Ihre Delegation“ bzw. „Sie“. Geschlecht und Pronomen der Delegierten
+  kennt der Skill nicht (Personendaten sind `[redacted]`) und fragt auch nicht danach.
+  Gilt auch für Kommentare und Bewertung im Doc. Zitate aus dem Papier bleiben wörtlich.
 - **Klassifikation klar erkennbar:**
   - Bei **Akzeptiert**: Glückwunsch zur Annahme, Lob, und die optionalen Wünsche als
     freundliche Anregungen für die Konferenz.
   - Bei **Bitte überarbeiten**: klar sagen, dass eine Überarbeitung nötig ist, und dass
     man sich auf die neue Version freut.
 - Bei **Zweitkorrekturen**: zuerst auf die Punkte des letzten Feedbacks eingehen. Umgesetzte
-  Punkte konkret anerkennen (gern mit Zitat der neuen Stelle), offene Punkte mit Bezug auf
+  Punkte anerkennen (bei Annahme knapp, siehe nächster Punkt), offene Punkte mit Bezug auf
   das letzte Feedback („Im letzten Feedback hatten wir … angeregt; bisher steht dort …“).
   Neue Punkte nur, wenn die Bewertung sie erlaubt (SKILL.md, Schritt 2), und dann als neu
   kenntlich machen. Den Review-Text nicht wörtlich wiederholen.
+- **Überarbeitet und jetzt angenommen** (Zweitkorrektur mit Akzeptiert, auch schon
+  angenommene, erneut eingereichte Papiere): **nicht im Detail aufzählen, was neu ist.**
+  Kurz und wertschätzend auf das Papier eingehen und den **am besten verbesserten Punkt in
+  einem Satz** herausstellen (gern mit Zitat). Die übrigen Verbesserungen weglassen oder in
+  **einem** Satz als Aufzählung nennen. Der Text darf hier deutlich kürzer sein als die
+  übliche Länge. Die ausführliche Umsetzungsliste steht nur im Doc (dokument-aufbau.md,
+  Abschnitt 2), nicht im Feedback-Text.
 - Bei einem **schon angenommenen, erneut eingereichten** Papier: für die Verbesserung
-  danken, konkret sagen, was jetzt besser ist, und die erneute Annahme bestätigen. Offene
+  danken, den wichtigsten Gewinn nennen (wie im Punkt davor) und die erneute Annahme
+  bestätigen. Offene
   Wünsche nur als Anregungen. (Bei „Entscheidung nötig“ zwei Varianten, dokument-aufbau.md.)
 - **Optionale Absätze** (vergleichbare Positionen, Umgang mit KI): siehe unten. Sie zählen
   nicht zu den ~3 Kernpunkten und nicht zur Länge.
 - Sprache: einfach, freundlich, respektvoll im Sie; **Sätze < 25 Wörter**.
-- Länge: etwa **150–300 Wörter ohne Zitate**.
+- Länge: etwa **150–300 Wörter ohne Zitate**; bei überarbeiteten, jetzt angenommenen
+  Papieren gern kürzer.
 - Nie die interne Checkliste, Etiketten („Kernpunkt 1“), Prozentwerte, den Namen der
   Feedback-Form oder den Verdacht „KI-generiert“ in den Feedback-Text schreiben – ein
   KI-Verdacht ist Sache der vorsitzenden Person. Erlaubt ist nur der allgemeine, optionale
   Absatz zum Umgang mit KI (typische-probleme.md, „Umgang mit KI“).
 - **Typische Probleme** (1:1 abgearbeitete Punkte zur Diskussion, neue Fonds, flache
-  Recherche, KI) behandelst du nach [typische-probleme.md](typische-probleme.md).
+  Recherche, KI, kein echtes Positionspapier, Duplikat) behandelst du nach
+  [typische-probleme.md](typische-probleme.md). Bei den Fällen „Kein echtes
+  Positionspapier“ und „Doppelt eingereichtes Papier“ ersetzt das Gerüst dort die
+  Kernpunkte; alle anderen festen Regeln gelten weiter.
 - Die Zitatregeln unten gelten immer.
 
 ## Frei (Sache der Form)
