@@ -144,6 +144,9 @@ werden.“, dann der Text nach `feedback-vorlage.md`. Wörtliche Zitate als Mark
   `Optionaler Absatz (Vergleich): vor dem Entwurf frage ich nach. Beleg bei Äthiopien: „…“`
   oder `Optionaler Absatz (KI): nur wegen der ⚠ Warnung oben; vor dem Entwurf frage ich nach.`
   Anker aus deinem eigenen Satz, nicht aus einem Zitat.
+- **Absätze aus Textbausteinen** stehen ganz normal im Text. Am ersten Satz ein Kommentar
+  `Textbaustein „<Name>“: <Anpassung oder „unverändert“>`; ein nicht füllbarer Platzhalter
+  bleibt als `{{…}}` stehen, mit `? Unsicher:`-Kommentar ([textbausteine.md](textbausteine.md)).
 - Bei **Entscheidung nötig** zwei Unterüberschriften „Variante A: Akzeptiert“ und
   „Variante B: Bitte überarbeiten“, je ein vollständiger Text. In Variante A stehen die
   Verschlechterungen als freundliche Anregungen, in Variante B als Kernpunkte.

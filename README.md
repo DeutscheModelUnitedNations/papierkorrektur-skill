@@ -26,6 +26,7 @@ plugins/papierkorrektur/
     references/vergleichbare-positionen.md # Hinweis auf Papiere naheliegender Staaten mit ähnlicher Position
     references/typische-probleme.md      # wiederkehrende Probleme (1:1-Abarbeitung, neue Fonds, Recherche, KI)
     references/ki-muster.md              # KI-Muster zum Gegenlesen des Feedback-Texts (nach blader/humanizer, MIT)
+    references/textbausteine.md          # freigegebene Textbausteine der Person: Grußformel, Standardabsätze
     scripts/papiertext.py                # Papier-JSON → Text, Wortzahlen, Formalprüfung, Versionsvergleich; --form
 scripts/lint_skill.py                    # Skill-Lint (Versionen, Frontmatter, Verweise; --tag)
 scripts/bump_version.py                  # Versionsnummer an allen Stellen setzen
@@ -53,6 +54,12 @@ Lokal zum Testen:
 
 Beim ersten Aufruf fragt der MCP-Server nach der Anmeldung im DELEGATOR (OAuth über `/mcp`).
 Die Projektleitung der Konferenz muss KI-Assistenten freigeschaltet haben.
+
+**Eigene Textbausteine:** Im DELEGATOR unter Papier-Hub → **Textbausteine verwalten** lässt sich
+pro Baustein mit dem Roboter-Symbol freigeben, dass KI-Assistenten ihn lesen dürfen. Ein
+freigegebener Baustein namens „Signatur“ oder „Grußformel“ ist dann der Abschluss jedes
+Entwurfs (keine Frage mehr nach Name und Rolle); die anderen nimmt der Skill als Vorlage für
+passende Absätze im Feedback-Text. Nicht freigegebene Bausteine sieht er nicht.
 
 Wer den DELEGATOR schon als claude.ai-Connector verbunden hat, bekommt die Werkzeuge
 doppelt. Das stört nicht; wer es vermeiden will, löscht `plugins/papierkorrektur/.mcp.json`.
