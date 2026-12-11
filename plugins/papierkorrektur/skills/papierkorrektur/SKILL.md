@@ -43,7 +43,8 @@ Papiere naheliegender Staaten mit ähnlicher Position).
 - **Änderungen der Person sind Goldstandard.** Was die korrigierende Person im Doc selbst
   geändert hat, bleibt bei jeder späteren Überarbeitung wortgleich stehen – nie
   zurückschreiben, umformulieren, „glätten“ oder weglassen (Abschnitt „Überarbeiten auf
-  Wunsch“ unten).
+  Wunsch“ unten). Einzige Ausnahme: offensichtliche Rechtschreib- und Tippfehler darfst du
+  verbessern.
 - **Geschlechtsneutral formulieren**, im Feedback-Text und im Doc (feedback-vorlage.md).
 - Sprache: Deutsch, außer das Papier oder die Person nutzt eine andere.
 
@@ -313,7 +314,9 @@ Bittet die Person, etwas am Doc zu ändern („mach den Schluss kürzer“, „n
 2. **Händische Änderungen sind Goldstandard.** Sie bleiben wortgleich stehen, auch wenn sie
    einer Regel dieses Skills widersprechen (abgenutzte Wendung, Satzlänge, KI-Muster,
    Form). Nicht zurückschreiben, nicht umformulieren, nicht kürzen, nicht verschieben. Hat
-   die Person etwas gelöscht, kommt es nicht wieder.
+   die Person etwas gelöscht, kommt es nicht wieder. Offensichtliche Rechtschreib- und
+   Tippfehler darfst du verbessern – nur die, keine Wortwahl, keinen Stil, keine
+   Zeichensetzung nach Geschmack – und sagst kurz im Chat, dass du das getan hast.
 3. **Nur ändern, worum gebeten wurde.** Der Rest des Docs bleibt, wie er ist. Schreibst du
    einen Abschnitt neu, baust du die händischen Änderungen darin unverändert ein.
 4. **Widerspricht der Wunsch einer händischen Änderung** (z. B. „schreib den Text neu“,
@@ -366,7 +369,8 @@ gilt die Zustimmung nur für die genannten; „alle“ heißt alle aus dieser Ru
    Entwürfe der Sitzung und frag nicht erneut. Will die Person keine Grußformel, lass sie weg.
 2. **Doc neu lesen.** Lies den Abschnitt „Feedback-Text“ (und die Klassifikation) frisch aus
    dem Doc – die Person hat ihn vielleicht geändert. Nimm diese Fassung, nicht deine eigene,
-   und übernimm sie wortgleich (Abschnitt „Überarbeiten auf Wunsch“).
+   und übernimm sie wortgleich, bis auf offensichtliche Rechtschreibfehler (Abschnitt
+   „Überarbeiten auf Wunsch“).
    Offene `? Unsicher:`-Kommentare nicht stillschweigend übergehen: Ist einer noch offen und
    betrifft den Feedback-Text, kurz nachfragen, ob er so bleiben soll.
    - **Optionale Absätze** (vergleichbare Positionen, Umgang mit KI): Steht einer noch im
