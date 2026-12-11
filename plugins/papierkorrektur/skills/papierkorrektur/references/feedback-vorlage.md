@@ -52,6 +52,8 @@ Regeln gelten in jeder Form. Frei ist nur, wie der Text gebaut ist.
 - Bei einem **schon angenommenen, erneut eingereichten** Papier: für die Verbesserung
   danken, konkret sagen, was jetzt besser ist, und die erneute Annahme bestätigen. Offene
   Wünsche nur als Anregungen. (Bei „Entscheidung nötig“ zwei Varianten, dokument-aufbau.md.)
+- **Textbausteine** der Person ersetzen deinen Wortlaut, wo sie passen; die festen Regeln
+  gelten auch für sie ([textbausteine.md](textbausteine.md), „Standardabsätze“).
 - **Optionale Absätze** (vergleichbare Positionen, Umgang mit KI): siehe unten. Sie zählen
   nicht zu den ~3 Kernpunkten und nicht zur Länge.
 - Sprache: einfach, freundlich, respektvoll im Sie; **Sätze < 25 Wörter**.
@@ -145,8 +147,12 @@ auf Ihre überarbeitete Version!
 
 ## Grußformel im Entwurf
 
-Beim Anlegen des Korrekturentwurfs im DELEGATOR (SKILL.md, Schritt 5) hängst du nach dem
-Schlusssatz und einer Leerzeile an:
+**Mit Signatur-Baustein** (textbausteine.md, „Grußformel“): Nach dem Schlusssatz und einer
+Leerzeile kommt der Baustein, so wie er ist, Platzhalter gefüllt, Zeilenumbrüche erhalten.
+Keine eigene Grußzeile davor, keine Frage nach Name und Rolle.
+
+**Ohne Signatur-Baustein:** Beim Anlegen des Korrekturentwurfs im DELEGATOR (SKILL.md,
+Schritt 5) hängst du nach dem Schlusssatz und einer Leerzeile an:
 
 ```markdown
 Mit freundlichen Grüßen,

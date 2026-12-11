@@ -3,7 +3,9 @@
 Werkzeuge: `whoami`, `graphql_schema`, `graphql_query` (Präfix je nach Installation), dazu
 das Werkzeug für **Korrekturentwürfe** (siehe unten), `agenda_item_context` für Gremientext
 und Punkte zur Diskussion eines Themas (gremientext.md), `paper_reviews` für frühere Reviews
-eines Papiers und `agenda_item_papers` für die anderen Papiere eines Themas. Alle Werkzeuge
+eines Papiers, `agenda_item_papers` für die anderen Papiere eines Themas und
+`review_snippets` für die freigegebenen Textbausteine der Person (textbausteine.md; anlegen
+und ändern mit `createReviewerSnippet` / `updateReviewerSnippet`, nur auf Wunsch). Alle Werkzeuge
 und Abfragen nehmen die `conferenceId`. Getestet 2026-11, `paper_reviews` und
 `agenda_item_papers` 2026-12.
 
