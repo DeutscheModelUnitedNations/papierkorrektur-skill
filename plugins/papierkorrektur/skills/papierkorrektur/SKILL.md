@@ -284,7 +284,9 @@ sonst klingt jedes Feedback gleich.
    Schluss die Vorfreude auf Debatte und Arbeitspapier; vorher mit `agenda_item_papers`
    prüfen, ob die Delegation schon eins eingereicht hat. Abgenutzte Wendungen meiden.
    Bei Zweitkorrekturen und schon angenommenen Papieren geht der Text zuerst auf die Punkte
-   des letzten Reviews ein (feedback-vorlage.md). Optionale Absätze (vergleichbare
+   des letzten Reviews ein (feedback-vorlage.md). Wird ein überarbeitetes Papier angenommen,
+   nur kurz wertschätzen und den am besten verbesserten Punkt in einem Satz herausstellen,
+   den Rest weglassen oder in einem Satz aufzählen. Optionale Absätze (vergleichbare
    Positionen, Umgang mit KI) stehen als normaler Absatz vor dem Schluss, ohne Kennzeichnung
    im Text; optional sind sie nur laut Kommentar (feedback-vorlage.md, „Optionale
    Absätze“). Im Doc ohne Signatur – die Grußformel kommt erst beim Anlegen des Entwurfs

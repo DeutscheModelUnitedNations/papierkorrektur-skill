@@ -74,17 +74,26 @@ Regeln gelten in jeder Form. Frei ist nur, wie der Text gebaut ist.
   - Bei **Bitte überarbeiten**: klar sagen, dass eine Überarbeitung nötig ist, und dass
     man sich auf die neue Version freut.
 - Bei **Zweitkorrekturen**: zuerst auf die Punkte des letzten Feedbacks eingehen. Umgesetzte
-  Punkte konkret anerkennen (gern mit Zitat der neuen Stelle), offene Punkte mit Bezug auf
+  Punkte anerkennen (bei Annahme knapp, siehe nächster Punkt), offene Punkte mit Bezug auf
   das letzte Feedback („Im letzten Feedback hatten wir … angeregt; bisher steht dort …“).
   Neue Punkte nur, wenn die Bewertung sie erlaubt (SKILL.md, Schritt 2), und dann als neu
   kenntlich machen. Den Review-Text nicht wörtlich wiederholen.
+- **Überarbeitet und jetzt angenommen** (Zweitkorrektur mit Akzeptiert, auch schon
+  angenommene, erneut eingereichte Papiere): **nicht im Detail aufzählen, was neu ist.**
+  Kurz und wertschätzend auf das Papier eingehen und den **am besten verbesserten Punkt in
+  einem Satz** herausstellen (gern mit Zitat). Die übrigen Verbesserungen weglassen oder in
+  **einem** Satz als Aufzählung nennen. Der Text darf hier deutlich kürzer sein als die
+  übliche Länge. Die ausführliche Umsetzungsliste steht nur im Doc (dokument-aufbau.md,
+  Abschnitt 2), nicht im Feedback-Text.
 - Bei einem **schon angenommenen, erneut eingereichten** Papier: für die Verbesserung
-  danken, konkret sagen, was jetzt besser ist, und die erneute Annahme bestätigen. Offene
+  danken, den wichtigsten Gewinn nennen (wie im Punkt davor) und die erneute Annahme
+  bestätigen. Offene
   Wünsche nur als Anregungen. (Bei „Entscheidung nötig“ zwei Varianten, dokument-aufbau.md.)
 - **Optionale Absätze** (vergleichbare Positionen, Umgang mit KI): siehe unten. Sie zählen
   nicht zu den ~3 Kernpunkten und nicht zur Länge.
 - Sprache: einfach, freundlich, respektvoll im Sie; **Sätze < 25 Wörter**.
-- Länge: etwa **150–300 Wörter ohne Zitate**.
+- Länge: etwa **150–300 Wörter ohne Zitate**; bei überarbeiteten, jetzt angenommenen
+  Papieren gern kürzer.
 - Nie die interne Checkliste, Etiketten („Kernpunkt 1“), Prozentwerte, den Namen der
   Feedback-Form oder den Verdacht „KI-generiert“ in den Feedback-Text schreiben – ein
   KI-Verdacht ist Sache der vorsitzenden Person. Erlaubt ist nur der allgemeine, optionale
