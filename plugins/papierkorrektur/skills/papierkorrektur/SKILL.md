@@ -276,9 +276,9 @@ sonst klingt jedes Feedback gleich.
 5. **Text schreiben** nach den festen Regeln in [feedback-vorlage.md](references/feedback-vorlage.md)
    und dem Gerüst der Form in [feedback-formen.md](references/feedback-formen.md): Anrede
    „Ehrenwerte Delegation <Staat>,“, durchgehend Siezen, Dank im ersten Absatz, konkretes
-   Lob, die ~3 Kernpunkte mit wörtlichen Blockzitaten, je mit Warum und Vorschlag – der
-   Vorschlag mit dem Nutzen für die Delegation verknüpft („…, so haben Sie im Gremium eine
-   bessere Verhandlungsgrundlage“; feedback-vorlage.md, „Vorschläge mit Motivation“),
+   Lob, die ~3 Kernpunkte mit wörtlichen Blockzitaten, je mit Warum und Vorschlag – wo es gut
+   passt, einen Vorschlag mit dem Nutzen für die Delegation verknüpfen (nicht bei jedem
+   Punkt; feedback-vorlage.md, „Vorschläge mit Motivation“),
    Klassifikation klar erkennbar, ermutigender Schluss („auf einem guten Weg“). Keine
    Vergleiche mit anderen Teilnehmenden. Bei einem guten, angenommenen Positionspapier im
    Schluss die Vorfreude auf Debatte und Arbeitspapier; vorher mit `agenda_item_papers`

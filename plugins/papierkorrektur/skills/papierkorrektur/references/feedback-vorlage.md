@@ -43,12 +43,12 @@ Regeln gelten in jeder Form. Frei ist nur, wie der Text gebaut ist.
   - was gemeint ist – mit **wörtlichem Zitat** der Stelle als Blockzitat
     (bei fehlenden Inhalten statt Zitat sagen, wo es hingehört),
   - **warum** es wichtig ist / **wofür** man es auf der Konferenz braucht,
-  - ein **konkreter Vorschlag**, was zu tun ist – **mit dem Nutzen für die Delegation
-    verknüpft** (unten, „Vorschläge mit Motivation“).
-- **Vorschläge mit Motivation:** Jede Bitte um eine Änderung sagt, was die Delegation selbst
-  davon hat – auf der Konferenz, in der Debatte, beim Verhandeln. So wird klar, dass sie das
-  Papier für sich verbessert, nicht für den Vorsitz. Der Nutzen ist konkret und passt zum
-  Punkt, z. B.:
+  - ein **konkreter Vorschlag**, was zu tun ist.
+- **Vorschläge mit Motivation – nur wo es gut passt:** Ab und zu, wenn es sich anbietet,
+  verknüpfst du einen Vorschlag mit dem, was die Delegation selbst davon hat – auf der
+  Konferenz, in der Debatte, beim Verhandeln. So wird klar, dass sie das Papier für sich
+  verbessert, nicht für den Vorsitz. **Nicht bei jedem Punkt:** meist ein-, höchstens
+  zweimal pro Text, gern auch gar nicht. Der Nutzen ist konkret und passt zum Punkt, z. B.:
   - „Wenn Sie hier ein bestehendes Programm nennen, haben Sie im Gremium eine noch bessere
     Verhandlungsgrundlage.“
   - „Ein Blick auf das Abstimmungsverhalten Ihres Landes macht Ihre Position in der Debatte
@@ -56,8 +56,8 @@ Regeln gelten in jeder Form. Frei ist nur, wie der Text gebaut ist.
   - „Mit zwei klaren Schwerpunkten wissen Sie in den Verhandlungen sofort, wofür Sie kämpfen
     und wo Sie nachgeben können.“
 
-  Den Nutzen nicht jedes Mal gleich anhängen: Wortlaut und Stellung wechseln (mal als
-  Nachsatz, mal vorweg als Ziel, mal als Frage). Nicht: „damit Ihr Papier angenommen wird“,
+  Wortlaut und Stellung wechseln (mal als Nachsatz, mal vorweg als Ziel, mal als Frage).
+  Nicht: „damit Ihr Papier angenommen wird“,
   „damit wir zufrieden sind“ – der Nutzen liegt auf der Konferenz, nicht bei der Korrektur.
 - **Geschlechtsneutral formulieren**, wo es geht – Rollen eher als Funktion oder Tätigkeit
   statt als Personenbezeichnung: „vermittelnde Rolle“ oder „Vermittlung“ statt

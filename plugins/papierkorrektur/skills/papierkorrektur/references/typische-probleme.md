@@ -119,8 +119,8 @@ Diskussionspunkten eine kurze Liste „Warum kein echtes Positionspapier“ mit 
    Regierung nach außen schreiben, mit der Bedeutung des Themas für das Land beginnen,
    zwei oder drei Schwerpunkte setzen, konkrete Vorschläge für die Resolution machen.
 7. Hinweis auf Rückfragen über die Nachrichtenfunktion (feedback-vorlage.md).
-8. Ermutigender Schluss mit Vorfreude auf die neue Fassung – wie immer mit Nutzen für die
-   Delegation („…, damit Sie gut vorbereitet in die Debatte gehen“).
+8. Ermutigender Schluss mit Vorfreude auf die neue Fassung, wenn es passt mit Nutzen für
+   die Delegation („…, damit Sie gut vorbereitet in die Debatte gehen“).
 
 Beispielton:
 > In Ihrem Text steckt viel Vorbereitung, besonders zu den Interessen Ihres Landes in der

@@ -428,9 +428,9 @@ höchstens **einmal pro Sitzung**, am besten gar nicht:
   viele“) – nicht nur abgenutzt, sondern verboten (feedback-vorlage.md)
 - „Stellen Sie sich vor …“ als Anfang jeder Szene – auch Szenen brauchen wechselnde
   Einstiege („Auf dem Flug nach …“, „Der Vorsitz erteilt Ihnen das Wort.“)
-- derselbe Nutzen-Nachsatz bei jedem Kernpunkt („…, so haben Sie eine bessere
-  Verhandlungsgrundlage“) – die Motivation gehört dazu (feedback-vorlage.md), aber jedes
-  Mal anders und passend zum Punkt
+- ein Nutzen-Nachsatz bei jedem Kernpunkt („…, so haben Sie eine bessere
+  Verhandlungsgrundlage“) – Motivation nur, wo sie gut passt (feedback-vorlage.md), und
+  jedes Mal anders
 - „Sie sind auf einem guten Weg“ wortgleich in jedem Text – den ermutigenden Schluss
   jedes Mal anders und mit Bezug aufs Papier formulieren
 
