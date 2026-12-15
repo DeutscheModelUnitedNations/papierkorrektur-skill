@@ -13,5 +13,8 @@
     "korrektur",
     "mcp"
   ],
-  "license": "MIT"
+  "license": "MIT",
+  "dependencies": [
+    "humanizer-de"
+  ]
 }

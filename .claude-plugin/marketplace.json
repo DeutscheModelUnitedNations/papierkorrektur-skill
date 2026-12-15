@@ -22,6 +22,18 @@
         "korrektur",
         "mcp"
       ]
+    },
+    {
+      "name": "humanizer-de",
+      "source": {
+        "source": "github",
+        "repo": "marmbiz/humanizer-de",
+        "ref": "v5.28.4",
+        "sha": "09f57620b034412d912f96a2de3963e141fbeb16"
+      },
+      "description": "Deutscher Stil-Editor von Martin Moeller: erkennt und entfernt KI-Schreibmuster in deutschen Texten (72 Muster). Wird von papierkorrektur für den Feedback-Text genutzt.",
+      "homepage": "https://github.com/marmbiz/humanizer-de",
+      "category": "productivity"
     }
   ]
 }

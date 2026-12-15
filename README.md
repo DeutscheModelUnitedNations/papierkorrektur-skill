@@ -27,7 +27,6 @@ plugins/papierkorrektur/
     references/feedback-formen.md        # Formen, Einstiege, Schlüsse (vom Skript gelesen), abgenutzte Wendungen
     references/vergleichbare-positionen.md # Hinweis auf Papiere naheliegender Staaten mit ähnlicher Position
     references/typische-probleme.md      # wiederkehrende Probleme (1:1-Abarbeitung, neue Fonds, Recherche, KI)
-    references/ki-muster.md              # KI-Muster zum Gegenlesen des Feedback-Texts (nach blader/humanizer, MIT)
     references/textbausteine.md          # freigegebene Textbausteine der Person: Grußformel, Standardabsätze
     scripts/papiertext.py                # Papier-JSON → Text, Wortzahlen, Formalprüfung, Versionsvergleich; --form
 scripts/lint_skill.py                    # Skill-Lint (Versionen, Frontmatter, Verweise; --tag)
@@ -62,6 +61,13 @@ pro Baustein mit dem Roboter-Symbol freigeben, dass KI-Assistenten ihn lesen dü
 freigegebener Baustein namens „Signatur“ oder „Grußformel“ ist dann der Abschluss jedes
 Entwurfs (keine Frage mehr nach Name und Rolle); die anderen nimmt der Skill als Vorlage für
 passende Absätze im Feedback-Text. Nicht freigegebene Bausteine sieht er nicht.
+
+**humanizer-de:** Den Feedback-Text liest der Skill mit
+[humanizer-de](https://github.com/marmbiz/humanizer-de) von Martin Moeller auf KI-Muster gegen.
+Der Marketplace führt ihn als zweites Plugin (gepinnt auf v5.28.4), und `papierkorrektur`
+hängt davon ab: `/plugin install papierkorrektur@papierkorrektur` installiert ihn mit. Er
+funktioniert auch allein für beliebige deutsche Texte. Für ein Update `ref` und `sha` im
+Eintrag `humanizer-de` in `.claude-plugin/marketplace.json` auf einen neuen Tag setzen.
 
 Wer den DELEGATOR schon als claude.ai-Connector verbunden hat, bekommt die Werkzeuge
 doppelt. Das stört nicht; wer es vermeiden will, löscht `plugins/papierkorrektur/.mcp.json`.

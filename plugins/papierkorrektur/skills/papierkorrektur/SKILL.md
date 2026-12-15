@@ -18,7 +18,6 @@ Lies vor der ersten Korrektur einer Sitzung:
 - [references/feedback-vorlage.md](references/feedback-vorlage.md) – der Feedback-Text: feste Regeln, Zitate, Grußformel im Entwurf
 - [references/feedback-formen.md](references/feedback-formen.md) – Formen, Einstiege und Schlüsse für den Feedback-Text, abgenutzte Wendungen
 - [references/typische-probleme.md](references/typische-probleme.md) – wiederkehrende Probleme (1:1 abgearbeitete Punkte zur Diskussion, neue Fonds, flache Recherche, KI, kein echtes Positionspapier, doppelt eingereichtes Papier) und wie das Feedback damit umgeht
-- [references/ki-muster.md](references/ki-muster.md) – KI-Muster, auf die du den fertigen Feedback-Text gegenliest
 - [references/textbausteine.md](references/textbausteine.md) – die freigegebenen Textbausteine der Person: Grußformel, Standardabsätze, Platzhalter
 
 Bei Bedarf: [references/mcp-abfragen.md](references/mcp-abfragen.md) (getestete GraphQL-Abfragen,
@@ -26,6 +25,10 @@ Deeplinks), [references/gremientext.md](references/gremientext.md) (Gremientext 
 zur Diskussion aus dem Leitfaden des DELEGATOR) und, bei Erstkorrekturen,
 [references/vergleichbare-positionen.md](references/vergleichbare-positionen.md) (Hinweis auf
 Papiere naheliegender Staaten mit ähnlicher Position).
+
+Zum Gegenlesen des Feedback-Texts auf KI-Muster (Schritt 3) nutzt du den Skill **humanizer-de**
+([marmbiz/humanizer-de](https://github.com/marmbiz/humanizer-de)). Das Plugin bringt ihn als
+Abhängigkeit mit; wie du ihn hier einsetzt, steht in Schritt 3, Punkt 7.
 
 ## Feste Regeln
 
@@ -223,8 +226,9 @@ Bewerte nach dem [Korrekturleitfaden](references/korrekturleitfaden.md):
   `? Unsicher:` und erklärst kurz, was unklar ist und was die vorsitzende Person prüfen
   sollte (dokument-aufbau.md, „Unsicherheiten“).
 - KI-Verdacht nie als Tatsache: als `⚠ Warnung` mit konkreten Anzeichen, Entscheidung bei
-  der vorsitzenden Person. Anzeichen benennen hilft [ki-muster.md](references/ki-muster.md)
-  („Beim Papier selbst“); ein einzelnes Muster ist kein Beleg. Bei so einer Warnung kommt
+  der vorsitzenden Person. Anzeichen benennen hilft der Skill humanizer-de im Zweig „Nur
+  Audit“ (Cluster-Regel: Cluster zählen, nicht Einzelsignale; sein Sammelcheck ist
+  ausdrücklich keine Autorschaftsprüfung); ein einzelnes Muster ist kein Beleg. Bei so einer Warnung kommt
   ein **optionaler Absatz zum Umgang mit KI** in den Feedback-Text, allgemein und ohne
   Vorwurf ([typische-probleme.md](references/typische-probleme.md), „Umgang mit KI“).
 - **Typische Probleme** prüfst du nach [typische-probleme.md](references/typische-probleme.md):
@@ -345,10 +349,29 @@ sonst klingt jedes Feedback gleich.
    im Text; optional sind sie nur laut Kommentar (feedback-vorlage.md, „Optionale
    Absätze“). Im Doc ohne Signatur – die Grußformel kommt erst beim Anlegen des Entwurfs
    dazu (Schritt 5). Der Feedback-Text ist der letzte Abschnitt des Docs.
-7. **Auf KI-Muster gegenlesen** nach [ki-muster.md](references/ki-muster.md): Muster
-   markieren, umschreiben, gegenprüfen. Blockzitate, feste Regeln, das Gerüst der Form und
-   Text aus Textbausteinen bleiben unangetastet; kein Kernpunkt geht verloren. Ins Doc kommt
-   nur die Endfassung.
+7. **Auf KI-Muster gegenlesen** mit dem Skill humanizer-de: Modus **Sachlich**, Arbeitszweig
+   **Rewrite**, Pässe 0–5. Kein Combing, kein QGIR, kein Quellen-Sweep, keine Begrüßungszeile
+   („Less machine …“). Seine Ausgabe (Befunde, Vorher/Nachher, Kurzaudit) bleibt bei dir; ins
+   Doc kommt nur die Endfassung. Für den Feedback-Text gilt dabei zusätzlich:
+   - **Geschützt** wie direkte Zitate: Blockzitate aus dem Papier (auch wenn sie selbst voller
+     KI-Muster sind), Text aus Textbausteinen, die festen Regeln aus feedback-vorlage.md
+     (Anrede „Ehrenwerte Delegation …“, Siezen, Lob, Kernpunkte mit Zitat, Warum und
+     Vorschlag, erkennbare Klassifikation) und das Gerüst der gezogenen Form. Kein Kernpunkt,
+     kein Vorschlag, keine Zahl geht verloren.
+   - **Gewollt, kein Befund:** die Briefform mit Anrede und herzlichem Schluss (Muster 17,
+     38, 62), nummerierte und fette Punkte oder fette Leitfragen der Form (Muster 13, 14),
+     die ~3 Kernpunkte (Muster 9) und UN-Begriffe wie „operativer Teil“ oder „Präambel“
+     (Muster 58).
+   - **Strenger als der Skill:** höchstens **ein** Gedankenstrich im ganzen Text (Muster 16).
+   - Unsicherheit gehört als `? Unsicher:`-Kommentar ins Doc, nicht als Konditional-Stapel
+     (Muster 40) in den Text an die Delegation.
+
+   Ist humanizer-de nicht verfügbar (etwa wenn der Skill über den DELEGATOR-Server statt
+   über das Plugin geladen ist), lies den Text selbst einmal nur auf die häufigsten Muster:
+   „nicht X, sondern Y“, Schlusssätze, die nur wiederholen, Anlauf vor dem Punkt
+   („Im Folgenden …“), Dreierketten als Füllstoff, Gedankenstriche, gehäufte KI-Wörter
+   („entscheidend“, „unterstreicht“, „vielschichtig“) und überhöhtes Lob („ein wichtiger
+   Schritt in die richtige Richtung“). Den Punkt direkt sagen, statt Wendungen zu tauschen.
 8. **Zitate prüfen:** jedes Zitat gegen den Papiertext (exakt gleich, keine Marker).
 
 Die gewählte Form steht nicht im Feedback-Text, sondern als letzte Zeile im Abschnitt

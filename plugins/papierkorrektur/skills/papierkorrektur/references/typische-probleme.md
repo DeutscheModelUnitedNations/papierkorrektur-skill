@@ -61,7 +61,7 @@ Dasselbe gilt sinngemäß für neue Gremien, Kommissionen und Sonderbeauftragte
 ## Umgang mit KI
 
 **Erkennen:** Es gibt eine `⚠ Warnung` mit Anzeichen für einen KI-generierten Text
-(SKILL.md, Schritt 2; ki-muster.md, „Beim Papier selbst“). Ohne so eine Warnung entfällt
+(SKILL.md, Schritt 2; Skill humanizer-de, Zweig „Nur Audit“). Ohne so eine Warnung entfällt
 der Absatz.
 
 **Gewicht:** kein Kernpunkt. Ein **optionaler Absatz** im Feedback-Text (feedback-vorlage.md,
@@ -88,8 +88,8 @@ Typische Fälle (einer reicht, wenn er deutlich ist):
 - **weit zu lang:** etwa das Doppelte der 300–500 Wörter oder mehr. Leicht zu lang ist ein
   normaler Kernpunkt, kein Fall hierfür;
 - **beide Themen des Gremiums in einem Papier;**
-- **offensichtlich KI-generiert:** viele deutliche Anzeichen zugleich (ki-muster.md, „Beim
-  Papier selbst“), wie immer nur als `⚠ Warnung` mit Belegen, nie als Tatsache.
+- **offensichtlich KI-generiert:** viele deutliche Anzeichen zugleich (Skill humanizer-de,
+  Zweig „Nur Audit“), wie immer nur als `⚠ Warnung` mit Belegen, nie als Tatsache.
 
 **Gewicht:** keine inhaltliche Korrektur. Keine Kernpunkte, keine Checkliste, keine
 gezogene Form. Klassifikation **Bitte überarbeiten** – gemeint ist eine Neufassung. Im
