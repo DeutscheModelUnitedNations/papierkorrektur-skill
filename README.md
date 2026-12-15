@@ -4,7 +4,9 @@ Claude-Plugin-Marketplace mit einem Skill, der MUN-Positions- und Arbeitspapiere
 [MUNIFY DELEGATOR](https://delegator.munify.cloud) per MCP liest, Gremientext und Punkte zur Diskussion aus dem
 Vorbereitungsleitfaden des DELEGATOR holt, nach dem DMUN-Korrekturleitfaden bewertet und
 pro Papier ein Claude-Doc mit kommentiertem Papiertext, Klassifikation und Feedback-Text anlegt.
-Unsichere Einschätzungen markiert Claude dort per Kommentar. Nach dem Drüberschauen legt Claude
+Unsichere Einschätzungen markiert Claude dort per Kommentar. Zu Beginn reserviert Claude jedes
+Papier mit einem Platzhalter-Entwurf im DELEGATOR, damit es nicht doppelt korrigiert wird;
+bestehende Entwürfe werden dabei nie überschrieben. Nach dem Drüberschauen legt Claude
 auf Wunsch den (ggf. angepassten) Feedback-Text mit Grußformel als Korrekturentwurf im DELEGATOR
 an; abschicken und Status setzen tut die vorsitzende Person selbst.
 
