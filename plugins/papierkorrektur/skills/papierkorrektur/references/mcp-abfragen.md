@@ -1,7 +1,8 @@
 # MCP-Abfragen für den MUNIFY DELEGATOR
 
 Werkzeuge: `whoami`, `graphql_schema`, `graphql_query` (Präfix je nach Installation), dazu
-das Werkzeug für **Korrekturentwürfe** (siehe unten), `agenda_item_context` für Gremientext
+`upsertPaperReviewDraft` / `deletePaperReviewDraft` für **Korrekturentwürfe** und
+Platzhalter (siehe unten), `paper_queue` für wartende Papiere samt Entwurfsstand, `agenda_item_context` für Gremientext
 und Punkte zur Diskussion eines Themas (gremientext.md), `paper_reviews` für frühere Reviews
 eines Papiers, `agenda_item_papers` für die anderen Papiere eines Themas und
 `review_snippets` für die freigegebenen Textbausteine der Person (textbausteine.md; anlegen
@@ -97,6 +98,14 @@ Erst `submitted`, sonst `revised`. Beides leer → „Für dieses Thema wartet k
 
 **Die nächsten N Papiere:** dieselbe Abfrage mit `limit: N` in beiden Zweigen. Erst die
 `submitted` nehmen; sind es weniger als N, mit `revised` in deren Reihenfolge auffüllen.
+
+**Papiere, an denen schon jemand arbeitet, auslassen.** Die Abfragen oben kennen keine
+Entwürfe. Bevorzugt darum `paper_queue` mit
+`filter: { agendaItemId, type, status: [SUBMITTED], withoutOthersDrafts: true }`, bei zu
+wenigen Treffern mit `status: [REVISED]` auffüllen. Wer `findNextPaperToReview` oder die
+GraphQL-Abfrage nimmt, gleicht die Treffer mit `paper_queue` ab und überspringt Papiere mit
+nicht leerem `othersWorkingOnIt` (SKILL.md, „Papier reservieren“). Wartet dann keins mehr,
+sag das und nenne die Zahl der übersprungenen.
 
 ## Gremien und Themen einer Konferenz
 
@@ -220,14 +229,52 @@ um das ursprüngliche Papier zu bestimmen.
 Wenn eine Abfrage mit einem Feld- oder Filterfehler scheitert, schlag den Typ mit
 `graphql_schema` nach und korrigiere sie, statt zu raten.
 
+## Platzhalter-Entwurf
+
+Reserviert ein Papier, sobald seine Korrektur beginnt (SKILL.md, Schritt 0, „Papier
+reservieren“).
+
+1. **Prüfen, ob schon ein Entwurf da ist** – Pflicht, denn `upsertPaperReviewDraft`
+   ersetzt einen eigenen Entwurf ohne Nachfrage. `paper_queue` mit
+   `filter: { agendaItemId, role }` (bei Bedarf `type`, und `status` passend zum Papier)
+   aufrufen und den Eintrag mit der `paperId` suchen:
+   - Feld „eigener Entwurf“ gesetzt → **nichts anlegen** (Entwurf bestand schon).
+   - `othersWorkingOnIt` nicht leer → anhalten und die Person fragen (SKILL.md).
+   - Papier nicht in der Liste oder Lage unklar → **nichts anlegen**, kurz Bescheid geben.
+2. **Anlegen** mit `upsertPaperReviewDraft`:
+   - `conferenceId`, `paperId`
+   - `statusAfter: CHANGES_REQUESTED` (vorsichtige Vorbelegung; Schritt 5 setzt die echte
+     Klassifikation)
+   - `content` genau:
+     ```markdown
+     **Platzhalter – Korrektur in Arbeit.**
+
+     Dieser Entwurf reserviert das Papier, damit es nicht doppelt korrigiert wird. Bitte
+     nicht abschicken; der Feedback-Text folgt.
+     ```
+   - `alongsideOtherDrafts: true` nur, wenn die Person trotz fremdem Entwurf „ja“ gesagt hat.
+   - `overwriteAppEdits` **nie** setzen.
+3. Antworten:
+   - `CONFLICT` wegen fremdem Entwurf → Person fragen (SKILL.md).
+   - `CONFLICT` wegen eigener Änderungen in der App → es gibt schon einen Entwurf; nichts
+     tun, wie „Entwurf bestand schon“ behandeln.
+   - `CONFLICT`, weil das Papier noch ein Entwurf (`DRAFT`) ist → kein Platzhalter.
+   - `FORBIDDEN`/`NOT_FOUND` → einmal sagen, ohne Reservierung weiter.
+
+Merk dir pro Papier, ob **du** den Platzhalter in dieser Sitzung angelegt hast. Nur dann
+darf Schritt 5 ihn ersetzen und ein Abbruch ihn löschen (`deletePaperReviewDraft`, ohne
+`overwriteAppEdits`).
+
 ## Korrekturentwurf anlegen
 
-Der DELEGATOR-MCP hat ein Werkzeug, das einen **Korrekturentwurf** (Review-Entwurf) zu einem
-Papier schreibt. Abgeschickt wird der Entwurf erst von der vorsitzenden Person im DELEGATOR.
-Nur in SKILL.md, Schritt 5 benutzen – nach Zustimmung.
+`upsertPaperReviewDraft` schreibt den **Korrekturentwurf** (Review-Entwurf) zu einem Papier
+und ersetzt dabei den eigenen Entwurf. Abgeschickt wird er erst von der vorsitzenden Person
+im DELEGATOR. Nur in SKILL.md, Schritt 5 benutzen – nach Zustimmung – und nur, wenn der
+vorhandene Entwurf dein eigener, unveränderter Platzhalter ist (oder gar keiner da ist und
+vorher nachweislich keiner da war). Einen anderen bestehenden Entwurf nie überschreiben.
 
-- Werkzeug in der Werkzeugliste des DELEGATOR-Servers suchen (Name enthält in der Regel
-  „draft“/„Entwurf“ und „review“). Den genauen Namen nicht raten.
+- Heißt das Werkzeug in deiner Installation anders, in der Werkzeugliste des
+  DELEGATOR-Servers suchen (Name enthält „draft“ und „review“). Den Namen nicht raten.
 - **Eingabeschema lesen**, bevor du es aufrufst: welche IDs es braucht (`paperId`, ggf.
   `conferenceId` oder Version), in welchem Format der Text erwartet wird (Markdown, HTML,
   TipTap-JSON) und ob es eine Statusempfehlung (`ACCEPTED` / `CHANGES_REQUESTED`) nimmt.
