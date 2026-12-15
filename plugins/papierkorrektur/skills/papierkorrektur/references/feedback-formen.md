@@ -438,5 +438,5 @@ Auch eigene Wendungen nutzen sich ab: Hast du in der Sitzung einen Satzanfang sc
 nimm beim nächsten Papier einen anderen.
 
 Allgemeine KI-Muster jenseits dieser Liste (Kontraste, wiederholende Schlusssätze,
-Gedankenstriche, aufgeblähtes Lob) stehen im Skill humanizer-de
-([../../humanizer-de/SKILL.md](../../humanizer-de/SKILL.md)).
+Gedankenstriche, aufgeblähtes Lob) prüft der Skill humanizer-de (SKILL.md, Schritt 3,
+Punkt 7).

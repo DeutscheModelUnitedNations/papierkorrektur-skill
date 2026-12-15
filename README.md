@@ -27,9 +27,6 @@ plugins/papierkorrektur/
     references/typische-probleme.md      # wiederkehrende Probleme (1:1-Abarbeitung, neue Fonds, Recherche, KI)
     references/textbausteine.md          # freigegebene Textbausteine der Person: Grußformel, Standardabsätze
     scripts/papiertext.py                # Papier-JSON → Text, Wortzahlen, Formalprüfung, Versionsvergleich; --form
-  skills/humanizer-de/
-    SKILL.md                             # deutsche KI-Muster erkennen und umschreiben (nach blader/humanizer, MIT)
-    LICENSE.txt                          # MIT-Lizenz des Originals
 scripts/lint_skill.py                    # Skill-Lint (Versionen, Frontmatter, Verweise; --tag)
 scripts/bump_version.py                  # Versionsnummer an allen Stellen setzen
 tests/                                   # Tests für papiertext.py, bump_version.py und den Tag-Check
@@ -63,11 +60,12 @@ freigegebener Baustein namens „Signatur“ oder „Grußformel“ ist dann der
 Entwurfs (keine Frage mehr nach Name und Rolle); die anderen nimmt der Skill als Vorlage für
 passende Absätze im Feedback-Text. Nicht freigegebene Bausteine sieht er nicht.
 
-**humanizer-de:** Das Plugin bringt einen zweiten Skill mit, der deutsche Texte auf KI-Muster
-gegenliest und umschreibt („nicht X, sondern Y“, Schlusssätze mit Moral, Dreierketten,
-Gedankenstriche, Nominalstil, KI-Lieblingswörter, Lehnübersetzungen …). Die Papierkorrektur
-nutzt ihn für den Feedback-Text; er funktioniert aber auch allein für beliebige deutsche Texte,
-z. B. mit `/papierkorrektur:humanizer-de` oder „lies das mal auf KI-Floskeln“.
+**humanizer-de:** Den Feedback-Text liest der Skill mit
+[humanizer-de](https://github.com/marmbiz/humanizer-de) von Martin Moeller auf KI-Muster gegen.
+Der Marketplace führt ihn als zweites Plugin (gepinnt auf v5.28.4), und `papierkorrektur`
+hängt davon ab: `/plugin install papierkorrektur@papierkorrektur` installiert ihn mit. Er
+funktioniert auch allein für beliebige deutsche Texte. Für ein Update `ref` und `sha` im
+Eintrag `humanizer-de` in `.claude-plugin/marketplace.json` auf einen neuen Tag setzen.
 
 Wer den DELEGATOR schon als claude.ai-Connector verbunden hat, bekommt die Werkzeuge
 doppelt. Das stört nicht; wer es vermeiden will, löscht `plugins/papierkorrektur/.mcp.json`.

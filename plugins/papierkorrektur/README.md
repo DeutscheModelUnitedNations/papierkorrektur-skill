@@ -9,9 +9,8 @@ abschicken tut die vorsitzende Person. Für KI freigegebene Textbausteine nutzt 
 Grußformel („Signatur“/„Grußformel“) und als Vorlage für Standardabsätze. Aufruf zum Beispiel mit „Korrigier das nächste Positionspapier
 im Menschenrechtsrat“ oder direkt über `/papierkorrektur:papierkorrektur`.
 
-Dazu kommt der Skill `humanizer-de` (`/papierkorrektur:humanizer-de`): Er liest deutsche Texte
-auf typische KI-Muster gegen und schreibt sie um, ohne den Inhalt zu ändern. Die Papierkorrektur
-nutzt ihn für den Feedback-Text, er funktioniert aber auch für jeden anderen deutschen Text.
+Den Feedback-Text liest der Skill mit [humanizer-de](https://github.com/marmbiz/humanizer-de)
+auf KI-Muster gegen; das Plugin installiert ihn als Abhängigkeit mit.
 
 Installation in Claude Code:
 
