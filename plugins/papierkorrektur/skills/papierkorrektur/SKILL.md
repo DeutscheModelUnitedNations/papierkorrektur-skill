@@ -16,7 +16,6 @@ Lies vor der ersten Korrektur einer Sitzung:
 - [references/feedback-vorlage.md](references/feedback-vorlage.md) – der Feedback-Text: feste Regeln, Zitate, Grußformel im Entwurf
 - [references/feedback-formen.md](references/feedback-formen.md) – Formen, Einstiege und Schlüsse für den Feedback-Text, abgenutzte Wendungen
 - [references/typische-probleme.md](references/typische-probleme.md) – wiederkehrende Probleme (1:1 abgearbeitete Punkte zur Diskussion, neue Fonds, flache Recherche, KI, kein echtes Positionspapier, doppelt eingereichtes Papier) und wie das Feedback damit umgeht
-- [references/ki-muster.md](references/ki-muster.md) – KI-Muster, auf die du den fertigen Feedback-Text gegenliest
 - [references/textbausteine.md](references/textbausteine.md) – die freigegebenen Textbausteine der Person: Grußformel, Standardabsätze, Platzhalter
 
 Bei Bedarf: [references/mcp-abfragen.md](references/mcp-abfragen.md) (getestete GraphQL-Abfragen,
@@ -24,6 +23,9 @@ Deeplinks), [references/gremientext.md](references/gremientext.md) (Gremientext 
 zur Diskussion aus dem Leitfaden des DELEGATOR) und, bei Erstkorrekturen,
 [references/vergleichbare-positionen.md](references/vergleichbare-positionen.md) (Hinweis auf
 Papiere naheliegender Staaten mit ähnlicher Position).
+
+Zum Gegenlesen des Feedback-Texts auf KI-Muster (Schritt 3) nutzt du den Skill **humanizer-de**
+aus diesem Plugin. Ist er nicht geladen, lies [../humanizer-de/SKILL.md](../humanizer-de/SKILL.md).
 
 ## Feste Regeln
 
@@ -178,8 +180,8 @@ Bewerte nach dem [Korrekturleitfaden](references/korrekturleitfaden.md):
   `? Unsicher:` und erklärst kurz, was unklar ist und was die vorsitzende Person prüfen
   sollte (dokument-aufbau.md, „Unsicherheiten“).
 - KI-Verdacht nie als Tatsache: als `⚠ Warnung` mit konkreten Anzeichen, Entscheidung bei
-  der vorsitzenden Person. Anzeichen benennen hilft [ki-muster.md](references/ki-muster.md)
-  („Beim Papier selbst“); ein einzelnes Muster ist kein Beleg. Bei so einer Warnung kommt
+  der vorsitzenden Person. Anzeichen benennen hilft der Skill humanizer-de („Fremde Texte
+  auf KI prüfen“); ein einzelnes Muster ist kein Beleg. Bei so einer Warnung kommt
   ein **optionaler Absatz zum Umgang mit KI** in den Feedback-Text, allgemein und ohne
   Vorwurf ([typische-probleme.md](references/typische-probleme.md), „Umgang mit KI“).
 - **Typische Probleme** prüfst du nach [typische-probleme.md](references/typische-probleme.md):
@@ -300,10 +302,22 @@ sonst klingt jedes Feedback gleich.
    im Text; optional sind sie nur laut Kommentar (feedback-vorlage.md, „Optionale
    Absätze“). Im Doc ohne Signatur – die Grußformel kommt erst beim Anlegen des Entwurfs
    dazu (Schritt 5). Der Feedback-Text ist der letzte Abschnitt des Docs.
-7. **Auf KI-Muster gegenlesen** nach [ki-muster.md](references/ki-muster.md): Muster
-   markieren, umschreiben, gegenprüfen. Blockzitate, feste Regeln, das Gerüst der Form und
-   Text aus Textbausteinen bleiben unangetastet; kein Kernpunkt geht verloren. Ins Doc kommt
-   nur die Endfassung.
+7. **Auf KI-Muster gegenlesen** mit dem Skill humanizer-de (Text innerhalb einer anderen
+   Aufgabe: nur die Endfassung, die Funde bleiben bei dir). Für den Feedback-Text gilt dabei
+   zusätzlich:
+   - **Geschützt** wie wörtliche Zitate sind: Blockzitate aus dem Papier (auch wenn sie
+     selbst voller KI-Muster sind), Text aus Textbausteinen, die festen Regeln aus
+     feedback-vorlage.md (Anrede „Ehrenwerte Delegation …“, Siezen, Lob, Kernpunkte mit Zitat,
+     Warum und Vorschlag, erkennbare Klassifikation) und das Gerüst der gezogenen Form
+     (nummerierte, fette Punkte oder fette Leitfragen sind gewollt, kein Muster 19). Kein
+     Kernpunkt, kein Vorschlag, keine Zahl geht verloren.
+   - **Höchstens ein Gedankenstrich** im ganzen Text (Muster 8 hier strenger als im Skill).
+   - **Die ~3 Kernpunkte** sind keine Dreierkette (Muster 6); UN-Begriffe wie „operativer
+     Teil“ und „Präambel“ sind Fachsprache, kein Nominalstil (Muster 10).
+   - Ein herzlicher Schlusssatz ist Briefform, kein Schlusssatz mit Moral (Muster 2), solange
+     er nicht nur wiederholt.
+   - Unsicherheit gehört als `? Unsicher:`-Kommentar ins Doc, nicht als gestapelte
+     Abschwächung (Muster 9) in den Text an die Delegation.
 8. **Zitate prüfen:** jedes Zitat gegen den Papiertext (exakt gleich, keine Marker).
 
 Die gewählte Form steht nicht im Feedback-Text, sondern als letzte Zeile im Abschnitt

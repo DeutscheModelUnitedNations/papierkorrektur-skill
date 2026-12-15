@@ -25,9 +25,11 @@ plugins/papierkorrektur/
     references/feedback-formen.md        # Formen, Einstiege, Schlüsse (vom Skript gelesen), abgenutzte Wendungen
     references/vergleichbare-positionen.md # Hinweis auf Papiere naheliegender Staaten mit ähnlicher Position
     references/typische-probleme.md      # wiederkehrende Probleme (1:1-Abarbeitung, neue Fonds, Recherche, KI)
-    references/ki-muster.md              # KI-Muster zum Gegenlesen des Feedback-Texts (nach blader/humanizer, MIT)
     references/textbausteine.md          # freigegebene Textbausteine der Person: Grußformel, Standardabsätze
     scripts/papiertext.py                # Papier-JSON → Text, Wortzahlen, Formalprüfung, Versionsvergleich; --form
+  skills/humanizer-de/
+    SKILL.md                             # deutsche KI-Muster erkennen und umschreiben (nach blader/humanizer, MIT)
+    LICENSE.txt                          # MIT-Lizenz des Originals
 scripts/lint_skill.py                    # Skill-Lint (Versionen, Frontmatter, Verweise; --tag)
 scripts/bump_version.py                  # Versionsnummer an allen Stellen setzen
 tests/                                   # Tests für papiertext.py, bump_version.py und den Tag-Check
@@ -60,6 +62,12 @@ pro Baustein mit dem Roboter-Symbol freigeben, dass KI-Assistenten ihn lesen dü
 freigegebener Baustein namens „Signatur“ oder „Grußformel“ ist dann der Abschluss jedes
 Entwurfs (keine Frage mehr nach Name und Rolle); die anderen nimmt der Skill als Vorlage für
 passende Absätze im Feedback-Text. Nicht freigegebene Bausteine sieht er nicht.
+
+**humanizer-de:** Das Plugin bringt einen zweiten Skill mit, der deutsche Texte auf KI-Muster
+gegenliest und umschreibt („nicht X, sondern Y“, Schlusssätze mit Moral, Dreierketten,
+Gedankenstriche, Nominalstil, KI-Lieblingswörter, Lehnübersetzungen …). Die Papierkorrektur
+nutzt ihn für den Feedback-Text; er funktioniert aber auch allein für beliebige deutsche Texte,
+z. B. mit `/papierkorrektur:humanizer-de` oder „lies das mal auf KI-Floskeln“.
 
 Wer den DELEGATOR schon als claude.ai-Connector verbunden hat, bekommt die Werkzeuge
 doppelt. Das stört nicht; wer es vermeiden will, löscht `plugins/papierkorrektur/.mcp.json`.
